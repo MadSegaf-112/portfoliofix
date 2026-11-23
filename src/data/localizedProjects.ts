@@ -89,7 +89,7 @@ export const getLocalizedProjects = (lang: 'EN' | 'ID'): Project[] => {
                       title: '5. Demo Produk ABNA PICKS',
                       description:
                         'Tonton demo untuk melihat pengalaman ABNA PICKS secara langsung.',
-                      video: '/images/abna%20picks/demo%20picks.mp4',
+                      video: '/images/abna%20picks/demo%20picks-min.mp4',
                       image: '/images/abna%20picks/hero%20abnapicks.jpeg',
                     },
                   ],
@@ -262,14 +262,14 @@ export const getLocalizedProjects = (lang: 'EN' | 'ID'): Project[] => {
                       title: '1. Penemuan Produk & Katalog Parfum',
                       description:
                         'Pelanggan dapat menjelajahi katalog parfum dengan filter produk dan tampilan koleksi yang jelas untuk membantu menemukan aroma sesuai preferensi mereka.',
-                      image: '/images/abna%20commerce/abna%20katalog.png',
+                      image: '/images/abna%20commerce/abna%20katalog.webp',
                       imageAlt: 'Katalog ABNA Parfum dengan filter aroma dan kartu produk',
                     },
                     {
                       title: '2. Bagian Produk Pilihan',
                       description:
                         'Halaman storefront menampilkan koleksi parfum pilihan dan rekomendasi produk sebagai bagian dari pengalaman belanja.',
-                      image: '/images/abna%20commerce/abna%20product%20section.png',
+                      image: '/images/abna%20commerce/abna%20product%20section.webp',
                       imageAlt: 'Bagian produk pilihan pada storefront ABNA',
                     },
                     {
@@ -283,7 +283,7 @@ export const getLocalizedProjects = (lang: 'EN' | 'ID'): Project[] => {
                       title: '4. Notes Aroma & Cerita Produk',
                       description:
                         'Pengalaman produk juga menjelaskan lapisan aroma dan membantu pelanggan memahami karakter sebuah parfum.',
-                      image: '/images/abna%20commerce/abna%20product%20detail%202.png',
+                      image: '/images/abna%20commerce/abna%20product%20detail%202.webp',
                       imageAlt: 'Notes aroma dan informasi produk di ABNA Commerce',
                     },
                     {
@@ -426,14 +426,14 @@ export const getLocalizedProjects = (lang: 'EN' | 'ID'): Project[] => {
             },
             aiAdvisorExperience: {
               heading: 'AI Sebagai Konsultan Produk',
-              image: '/images/asusai1.png',
+              image: '/images/asusai1.webp',
               imageAlt: 'ASUS Fits For U - Antarmuka Analisis Kebutuhan Berbasis AI',
               content:
                 'Fitur AI dirancang sebagai pemandu produk yang solutif, bukan sekadar pelengkap visual.\n\nFungsi utama asisten cerdas ini adalah menerjemahkan bahasa dan kebutuhan manusia menjadi rekomendasi produk nyata.\n\nPengguna mungkin tidak tahu prosesor apa yang dibutuhkan atau berapa kapasitas RAM yang ideal, namun mereka tahu apa yang ingin mereka capai. Dengan bertitik tolak dari intensi pengguna, sistem menghadirkan pengalaman penemuan produk yang berpusat pada manusia.',
             },
             productDiscoveryExperience: {
               heading: 'Mengubah Kebutuhan Menjadi Rekomendasi Nyata',
-              image: '/images/asusai2.png',
+              image: '/images/asusai2.webp',
               imageAlt: 'ASUS Fits For U - Rekomendasi Laptop Personal & Perbandingan Produk',
               content:
                 'Antarmuka rekomendasi menghubungkan intensi pengguna dengan opsi laptop konkret.\n\nDaripada menampilkan seluruh produk secara seragam, sistem memprioritaskan opsi yang paling relevan dengan konteks pengguna, memberikan alasan mengapa produk tersebut direkomendasikan dan bagaimana produk mendukung aktivitas mereka.',

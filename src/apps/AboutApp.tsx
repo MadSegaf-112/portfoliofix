@@ -327,7 +327,7 @@ export const AboutApp: React.FC<AboutAppProps> = ({ onSelectWindow }) => {
       <div className="macx-about-header">
         <div className="macx-profile-photo-wrap">
           <img
-            src="/images/MuhammadAssegaf.jpg"
+            src="/images/meutama.jpeg"
             alt={profile.name}
             className="macx-profile-photo-img"
             loading="eager"
@@ -475,7 +475,7 @@ export const AboutApp: React.FC<AboutAppProps> = ({ onSelectWindow }) => {
             >
               <div className="macx-project-cover-wrap">
                 {project.coverImage ? (
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={project.coverImage}
                     alt={project.title}
                     className="macx-project-cover-img"

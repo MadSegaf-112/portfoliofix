@@ -198,7 +198,7 @@ export const ProjectThumbnailCard: React.FC<ProjectThumbnailCardProps> = ({
 // 1. Google Ads Dashboard Thumbnail (Right-Upper)
 export const GoogleAdsDashboardThumbnailArt: React.FC = () => (
   <ProjectThumbnailCard
-    image="/images/googleadsdashboard.jpg"
+    image="/images/googleadsdashboard.webp"
     clipId="thumb-googleads-dashboard"
   />
 );
@@ -206,7 +206,7 @@ export const GoogleAdsDashboardThumbnailArt: React.FC = () => (
 // 2. Google Ads Analytics Thumbnail (Left)
 export const GoogleAdsAnalyticsThumbnailArt: React.FC = () => (
   <ProjectThumbnailCard
-    image="/images/googleadsanalytics.jpg"
+    image="/images/googleadsanalytics.webp"
     clipId="thumb-googleads-analytics"
   />
 );
@@ -238,7 +238,7 @@ export const ZenHomeThumbnailArt: React.FC = () => (
 // 6. ASUS Fits For U Thumbnail (Middle-Right)
 export const AsusFitsForUThumbnailArt: React.FC = () => (
   <ProjectThumbnailCard
-    image="/images/asusaicover.png"
+    image="/images/asusaicover.webp"
     clipId="thumb-asusfitsforu"
   />
 );
@@ -253,7 +253,7 @@ export const AbnaPicksThumbnailArt: React.FC = () => (
 
 export const AbnaCommerceThumbnailArt: React.FC = () => (
   <ProjectThumbnailCard
-    image="/images/abna%20commerce/abna%20hero%20section.png"
+    image="/images/abna%20commerce/abna%20hero%20section.webp"
     clipId="thumb-abnacommerce"
   />
 );

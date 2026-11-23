@@ -479,10 +479,10 @@ export const projects: Project[] = [
       '/images/abna%20picks/quiz%204.jpeg',
     ],
     coverPlaceholder: 'fragrance',
-    visitUrl: 'https://abnapicks.netlify.app/',
-    externalUrl: 'https://abnapicks.netlify.app/',
+    visitUrl: 'https://abna.id/picks',
+    externalUrl: 'https://abna.id/picks',
     links: {
-      live: 'https://abnapicks.netlify.app/',
+      live: 'https://abna.id/picks',
     },
     tools: [
       'React',
@@ -578,7 +578,7 @@ export const projects: Project[] = [
             title: '5. ABNA PICKS Product Demo',
             description:
               'Watch a walkthrough of the ABNA PICKS experience.',
-            video: '/images/abna%20picks/demo%20picks.mp4',
+            video: '/images/abna%20picks/demo%20picks-min.mp4',
             image: '/images/abna%20picks/hero%20abnapicks.jpeg',
           },
         ],
@@ -718,17 +718,22 @@ export const projects: Project[] = [
     client: 'ABNA Parfum',
     description:
       'ABNA Commerce is a single-seller e-commerce platform being developed for ABNA Parfum. The platform aims to provide a complete online fragrance shopping experience while supporting the business operational needs.\n\nUnlike a generic e-commerce catalog, ABNA Commerce includes fragrance-specific product discovery features that allow customers to filter products based on fragrance family, top notes, middle notes, base notes, occasion, and gender.\n\nThe platform also includes product detail pages with variant selection, checkout workflows, payment integration through Midtrans, and shipping integration through Biteship.\n\nThis project is currently in progress and is presented as an active product engineering initiative rather than a fully launched or completed product.',
-    coverImage: '/images/abna%20commerce/abna%20hero%20section.png',
-    image: '/images/abna%20commerce/abna%20hero%20section.png',
+    coverImage: '/images/abna%20commerce/abna%20hero%20section.webp',
+    image: '/images/abna%20commerce/abna%20hero%20section.webp',
     images: [
-      '/images/abna%20commerce/abna%20hero%20section.png',
-      '/images/abna%20commerce/abna%20product%20section.png',
-      '/images/abna%20commerce/abna%20katalog.png',
+      '/images/abna%20commerce/abna%20hero%20section.webp',
+      '/images/abna%20commerce/abna%20product%20section.webp',
+      '/images/abna%20commerce/abna%20katalog.webp',
       '/images/abna%20commerce/abna%20product%20detail.png',
-      '/images/abna%20commerce/abna%20product%20detail%202.png',
+      '/images/abna%20commerce/abna%20product%20detail%202.webp',
       '/images/abna%20commerce/abna%20cart.png',
     ],
     coverPlaceholder: 'analytics',
+    visitUrl: 'https://abna.id/',
+    externalUrl: 'https://abna.id/',
+    links: {
+      live: 'https://abna.id/',
+    },
     tools: [
       'Next.js',
       'React',
@@ -787,14 +792,14 @@ export const projects: Project[] = [
             title: '1. Fragrance Discovery & Catalog Experience',
             description:
               'Customers can browse a fragrance catalog with product filters and clear collection layouts to help them find scents that suit their preferences.',
-            image: '/images/abna%20commerce/abna%20katalog.png',
+            image: '/images/abna%20commerce/abna%20katalog.webp',
             imageAlt: 'ABNA Parfum catalog with fragrance filters and product cards',
           },
           {
             title: '2. Curated Product Sections',
             description:
               'The storefront presents curated fragrance collections and product recommendations as part of the shopping experience.',
-            image: '/images/abna%20commerce/abna%20product%20section.png',
+            image: '/images/abna%20commerce/abna%20product%20section.webp',
             imageAlt: 'Curated fragrance product section on the ABNA storefront',
           },
           {
@@ -808,7 +813,7 @@ export const projects: Project[] = [
             title: '4. Fragrance Notes & Product Story',
             description:
               'The product experience also explains fragrance layers and helps customers understand the character of a scent.',
-            image: '/images/abna%20commerce/abna%20product%20detail%202.png',
+            image: '/images/abna%20commerce/abna%20product%20detail%202.webp',
             imageAlt: 'Fragrance notes and product storytelling on ABNA Commerce',
           },
           {
@@ -876,13 +881,13 @@ export const projects: Project[] = [
     client: 'Personal AI Product Development',
     description:
       'ASUS Fits For U is an AI-powered laptop advisor designed to help users find the ASUS laptop that best fits their needs. The project combines product thinking, UX design, and AI-assisted development to transform a complex laptop catalog into a more personalized recommendation experience.',
-    coverImage: '/images/asusaicover.png',
-    image: '/images/asusaicover.png',
+    coverImage: '/images/asusaicover.webp',
+    image: '/images/asusaicover.webp',
     images: [
-      '/images/asusaicover.png',
-      '/images/asusai1.png',
-      '/images/asusai2.png',
-      '/images/asusai3.png',
+      '/images/asusaicover.webp',
+      '/images/asusai1.webp',
+      '/images/asusai2.webp',
+      '/images/asusai3.webp',
     ],
     coverPlaceholder: 'laptop',
     visitUrl: 'https://asusfitsforru.netlify.app/',
@@ -984,14 +989,14 @@ export const projects: Project[] = [
       },
       aiAdvisorExperience: {
         heading: 'AI as a Product Advisor',
-        image: '/images/asusai1.png',
+        image: '/images/asusai1.webp',
         imageAlt: 'ASUS Fits For U - AI Advisor and Needs Analysis Interface',
         content:
           'The AI experience was designed around product guidance rather than simply adding AI as a visual feature.\n\nThe purpose of the advisor is to help translate human needs into product recommendations.\n\nA user may not know:\n• Which processor they need.\n• How much RAM is appropriate.\n• Which laptop series fits their lifestyle.\n• Whether portability or performance should be prioritized.\n\nHowever, they may know what they want to do.\n\nBy starting with user intent, the product can guide the discovery process from a more human-centered perspective.',
       },
       productDiscoveryExperience: {
         heading: 'Turning Needs into Recommendations',
-        image: '/images/asusai2.png',
+        image: '/images/asusai2.webp',
         imageAlt: 'ASUS Fits For U - Personalized Laptop Recommendations & Comparison',
         content:
           'The recommendation experience connects user intent with actual product options.\n\nRather than presenting every available product equally, the product experience focuses on surfacing options that are more relevant to the user\'s context.\n\nThe recommendation interface should help users understand:\n• Which products are recommended.\n• Why they may be suitable.\n• What type of user or need each option supports.\n• How different recommendations relate to their requirements.\n\nThe goal is not simply to display a list of laptops.\n\nThe goal is to provide context around product suitability.',
@@ -1096,21 +1101,21 @@ export const projects: Project[] = [
             title: 'Discover & Tell Us About Yourself',
             description:
               'The user entry point and natural-language prompt interface where users communicate what they need from a laptop, their budget, and primary use cases.',
-            image: '/images/asusai1.png',
+            image: '/images/asusai1.webp',
             imageAlt: 'ASUS Fits For U - Discover and User Needs Input Experience',
           },
           {
             title: 'Get Personalized Guidance & Matching Matrix',
             description:
               'The recommendation engine evaluates available models across multi-dimensional criteria (performance, portability, battery, gaming, display, value) and presents contextual scores.',
-            image: '/images/asusai2.png',
+            image: '/images/asusai2.webp',
             imageAlt: 'ASUS Fits For U - Personalized Guidance & Multi-Criteria Matching',
           },
           {
             title: 'Explore the Right Fit & Product Comparison',
             description:
               'Detailed product specifications, match score analysis, trade-off explanations, and direct product exploration for confident decision-making.',
-            image: '/images/asusai3.png',
+            image: '/images/asusai3.webp',
             imageAlt: 'ASUS Fits For U - Product Detail & Specification Comparison Experience',
           },
         ],
@@ -1152,7 +1157,7 @@ export const projects: Project[] = [
     tools: ['MySQL', 'SQL', 'CTE', 'Window Functions'],
     description:
       'Transforming 2,000+ rows of messy Google Ads performance data into a clean, reliable, and analysis-ready dataset to uncover campaign performance, profitability, and actionable business insights.',
-    coverImage: '/images/googleadsanalytics.jpg',
+    coverImage: '/images/googleadsanalytics.webp',
     coverPlaceholder: 'analytics',
     externalUrl:
       'https://medium.com/@massegaf208/cleaning-the-chaos-transforming-messy-google-ads-data-into-profitable-insights-with-mysql-f7c7d7cb8d3e',
@@ -1306,8 +1311,8 @@ export const projects: Project[] = [
     client: 'Personal Data Analytics Project',
     description:
       'An end-to-end Google Ads analytics project focused on transforming raw campaign data into a clean and executive-friendly Tableau dashboard. The project combined SQL data preparation, metric development, and visual design to evaluate advertising performance, sales trends, profitability, and device-level revenue.',
-    coverImage: '/images/googleadsdashboard.jpg',
-    image: '/images/googleadsdashboard.jpg',
+    coverImage: '/images/googleadsdashboard.webp',
+    image: '/images/googleadsdashboard.webp',
     coverPlaceholder: 'dashboard',
     visitUrl:
       'https://medium.com/@massegaf208/data-driven-marketing-transforming-google-ads-raw-data-into-an-executive-simple-dashboard-6eddb2140575',
@@ -1628,7 +1633,7 @@ export const projects: Project[] = [
     image: '/images/fypmedia.webp',
     images: [
       '/images/fypmedia.webp',
-      '/images/fypmedia1.webp',
+      '/images/fypmedia1-min.webp',
       '/images/fypmedia2.webp',
       '/images/fypmedia3.webp',
     ],
@@ -1800,7 +1805,7 @@ export const projects: Project[] = [
             title: 'Content Discovery & Personalized Feed',
             description:
               'Showcases how users discover stories and navigate through available content with strong headline hierarchy, visual preview cards, and category badges.',
-            image: '/images/fypmedia1.webp',
+            image: '/images/fypmedia1-min.webp',
             imageAlt: 'FYP Media News Content Discovery & Personalized Feed',
           },
           {
@@ -2057,8 +2062,8 @@ export const projects: Project[] = [
     client: 'Personal Product Design Case Study',
     description:
       'Tenang Sejenak is a digital mental health application designed to help users manage stress and support their emotional well-being through various self-care experiences in one platform.',
-    coverImage: '/images/TENANG SEJENAK THUMBNAIL.png',
-    image: '/images/TENANG SEJENAK THUMBNAIL.png',
+    coverImage: '/images/TENANG%20SEJENAK%20THUMBNAIL.webp',
+    image: '/images/TENANG%20SEJENAK%20THUMBNAIL.webp',
     coverPlaceholder: 'wellness',
     tools: [
       'Figma',

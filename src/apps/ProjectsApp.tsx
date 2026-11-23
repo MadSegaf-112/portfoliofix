@@ -138,7 +138,7 @@ export const ProjectsApp: React.FC = () => {
           {/* Real Project Cover Image */}
           {(selectedProject.coverImage || selectedProject.image) && (
             <div className="project-detail-cover-box">
-              <img
+              <img loading="lazy" decoding="async"
                 src={selectedProject.coverImage || selectedProject.image}
                 alt={selectedProject.title}
                 className="project-detail-cover-img"
@@ -327,7 +327,7 @@ export const ProjectsApp: React.FC = () => {
                   <h2 className="project-study-heading">{selectedProject.caseStudy.shoppingExperience.heading || 'Furniture Discovery'}</h2>
                   {selectedProject.caseStudy.shoppingExperience.image && (
                     <div className="project-feature-img-wrap" style={{ marginBottom: '14px' }}>
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={selectedProject.caseStudy.shoppingExperience.image}
                         alt={selectedProject.caseStudy.shoppingExperience.imageAlt || 'Furniture Discovery'}
                         className="project-feature-img"
@@ -348,7 +348,7 @@ export const ProjectsApp: React.FC = () => {
                   <h2 className="project-study-heading">{selectedProject.caseStudy.visualizationExperience.heading || 'Beyond Individual Products'}</h2>
                   {selectedProject.caseStudy.visualizationExperience.image && (
                     <div className="project-feature-img-wrap" style={{ marginBottom: '14px' }}>
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={selectedProject.caseStudy.visualizationExperience.image}
                         alt={selectedProject.caseStudy.visualizationExperience.imageAlt || 'Beyond Individual Products'}
                         className="project-feature-img"
@@ -369,7 +369,7 @@ export const ProjectsApp: React.FC = () => {
                   <h2 className="project-study-heading">{selectedProject.caseStudy.designExperience.heading || 'Designing the Space'}</h2>
                   {selectedProject.caseStudy.designExperience.image && (
                     <div className="project-feature-img-wrap" style={{ marginBottom: '14px' }}>
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={selectedProject.caseStudy.designExperience.image}
                         alt={selectedProject.caseStudy.designExperience.imageAlt || 'Designing the Space'}
                         className="project-feature-img"
@@ -390,7 +390,7 @@ export const ProjectsApp: React.FC = () => {
                   <h2 className="project-study-heading">{selectedProject.caseStudy.aiAdvisorExperience.heading || 'AI as a Product Advisor'}</h2>
                   {selectedProject.caseStudy.aiAdvisorExperience.image && (
                     <div className="project-feature-img-wrap" style={{ marginBottom: '14px' }}>
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={selectedProject.caseStudy.aiAdvisorExperience.image}
                         alt={selectedProject.caseStudy.aiAdvisorExperience.imageAlt || 'AI Advisor Experience'}
                         className="project-feature-img"
@@ -411,7 +411,7 @@ export const ProjectsApp: React.FC = () => {
                   <h2 className="project-study-heading">{selectedProject.caseStudy.productDiscoveryExperience.heading || 'Turning Needs into Recommendations'}</h2>
                   {selectedProject.caseStudy.productDiscoveryExperience.image && (
                     <div className="project-feature-img-wrap" style={{ marginBottom: '14px' }}>
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={selectedProject.caseStudy.productDiscoveryExperience.image}
                         alt={selectedProject.caseStudy.productDiscoveryExperience.imageAlt || 'Turning Needs into Recommendations'}
                         className="project-feature-img"
@@ -538,7 +538,7 @@ export const ProjectsApp: React.FC = () => {
                                 <source src={feat.video} type="video/mp4" />
                               </video>
                             ) : (
-                              <img src={feat.image} alt={feat.imageAlt || feat.title} className="project-feature-img" />
+                              <img loading="lazy" decoding="async" src={feat.image} alt={feat.imageAlt || feat.title} className="project-feature-img" />
                             )}
                           </div>
                         )}
@@ -584,7 +584,7 @@ export const ProjectsApp: React.FC = () => {
                   <h2 className="project-study-heading">{selectedProject.caseStudy.finalExperience.heading || 'The Final Experience'}</h2>
                   {selectedProject.caseStudy.finalExperience.image && (
                     <div className="project-feature-img-wrap" style={{ marginBottom: '14px' }}>
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={selectedProject.caseStudy.finalExperience.image}
                         alt={selectedProject.caseStudy.finalExperience.imageAlt || 'The Final Experience'}
                         className="project-feature-img"
