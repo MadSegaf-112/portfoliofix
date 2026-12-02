@@ -1,6 +1,6 @@
 ﻿import React from 'react';
-import { Linkedin, Mail, Twitter } from 'lucide-react';
-import { profile } from '@/data/portfolio';
+import { Github, Linkedin, Mail } from 'lucide-react';
+import { links, profile } from '@/data/portfolio';
 import { useLanguage } from '@/context/LanguageContext';
 
 interface MenuBarProps {
@@ -15,7 +15,7 @@ export const MenuBar: React.FC<MenuBarProps> = ({ time }) => {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
-  }).format(new Date(2026, 7, 21));
+  }).format(new Date());
 
   return (
     <header className="macx-topbar">
@@ -41,13 +41,13 @@ export const MenuBar: React.FC<MenuBarProps> = ({ time }) => {
             <Mail size={13} />
           </a>
           <a
-            href="https://twitter.com"
+            href={links.github}
             target="_blank"
             rel="noopener noreferrer"
             className="topbar-social-btn"
-            aria-label="Twitter / X"
+            aria-label="GitHub Profile"
           >
-            <Twitter size={13} />
+            <Github size={13} />
           </a>
         </div>
         <span className="topbar-divider" />

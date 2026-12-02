@@ -21,6 +21,13 @@ function AppContent() {
   } = useWindowManager();
 
   const [time, setTime] = useState('');
+  const [selectedProjectId, setSelectedProjectId] = useState('abna-commerce');
+  const [mobileShowDetail, setMobileShowDetail] = useState(false);
+  const openProject = (id: string) => {
+    setSelectedProjectId(id);
+    setMobileShowDetail(true);
+    openWindow('projects');
+  };
 
   useEffect(() => {
     const updateTime = () =>
@@ -43,7 +50,7 @@ function AppContent() {
       <div className="wallpaper" />
       <HelloOverlay />
       <MenuBar time={time} />
-      <Desktop
+      <Desktop selectedProjectId={selectedProjectId} mobileShowDetail={mobileShowDetail} onOpenProject={openProject} onBackToProjects={() => setMobileShowDetail(false)}
         windows={windows}
         onOpenWindow={openWindow}
         onCloseWindow={closeWindow}

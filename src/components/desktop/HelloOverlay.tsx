@@ -15,7 +15,7 @@ const PATH_2 =
 
 export const HelloOverlay: React.FC<HelloOverlayProps> = ({
   onComplete,
-  duration = 1.0,
+  duration = 0.4,
 }) => {
   const [visible, setVisible] = useState(true);
 
@@ -29,7 +29,15 @@ export const HelloOverlay: React.FC<HelloOverlayProps> = ({
       setVisible(false);
       if (onComplete) onComplete();
     }, totalRuntime);
-    return () => clearTimeout(timer);
+    // Let visitors skip the intro with any click or key press.
+    const skip = () => setVisible(false);
+    window.addEventListener('pointerdown', skip);
+    window.addEventListener('keydown', skip);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('pointerdown', skip);
+      window.removeEventListener('keydown', skip);
+    };
   }, [duration, onComplete]);
 
   return (

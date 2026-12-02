@@ -173,3 +173,31 @@ export const DockMailIcon: React.FC = () => (
     </g>
   </svg>
 );
+
+// 6. Engineering Icon (Dark slate tile with a three-node flow diagram)
+export const DockEngineeringIcon: React.FC = () => (
+  <svg viewBox="0 0 54 54" width="48" height="48" fill="none" className="dock-custom-svg">
+    <defs>
+      <linearGradient id="engBg" x1="0" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stopColor="#334155" />
+        <stop offset="1" stopColor="#0F172A" />
+      </linearGradient>
+      <linearGradient id="engBezel" x1="0" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stopColor="white" stopOpacity="0.35" />
+        <stop offset="0.3" stopColor="white" stopOpacity="0.05" />
+        <stop offset="1" stopColor="black" stopOpacity="0.3" />
+      </linearGradient>
+      <filter id="engDrop" x="-10%" y="-10%" width="120%" height="130%">
+        <feDropShadow dx="0" dy="4" stdDeviation="3.5" floodColor="#0F172A" floodOpacity="0.35" />
+      </filter>
+    </defs>
+    <g filter="url(#engDrop)">
+      <rect width="54" height="54" rx="12" fill="url(#engBg)" />
+      <rect x="0.75" y="0.75" width="52.5" height="52.5" rx="11.25" stroke="url(#engBezel)" strokeWidth="1.5" />
+      <path d="M19 17H30C33 17 35 19 35 22V24M19 37H30C33 37 35 35 35 32V30" stroke="#94A3B8" strokeWidth="2" strokeLinecap="round" />
+      <rect x="9" y="12" width="12" height="10" rx="2.5" fill="#F8FAFC" />
+      <rect x="9" y="32" width="12" height="10" rx="2.5" fill="#F8FAFC" />
+      <rect x="30" y="22" width="14" height="10" rx="2.5" fill="#60A5FA" />
+    </g>
+  </svg>
+);
