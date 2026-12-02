@@ -6,6 +6,11 @@ import { MacWindow } from './MacWindow';
 import { WindowContent } from '@/components/apps/WindowContent';
 
 interface WindowLayerProps {
+  selectedProjectId: string;
+  mobileShowDetail: boolean;
+  onOpenProject: (id: string) => void;
+  onBackToProjects: () => void;
+
   windows: Record<AppId, WindowState>;
   onFocus: (id: AppId) => void;
   onClose: (id: AppId) => void;
@@ -16,6 +21,10 @@ interface WindowLayerProps {
 }
 
 export const WindowLayer: React.FC<WindowLayerProps> = ({
+  selectedProjectId,
+  mobileShowDetail,
+  onOpenProject,
+  onBackToProjects,
   windows,
   onFocus,
   onClose,
@@ -54,7 +63,7 @@ export const WindowLayer: React.FC<WindowLayerProps> = ({
               onMaximize={onMaximize}
               onPositionChange={onPositionChange}
             >
-              <WindowContent activeWindow={id} onSelectWindow={onOpenWindow} />
+              <WindowContent selectedProjectId={selectedProjectId} mobileShowDetail={mobileShowDetail} onOpenProject={onOpenProject} onBackToProjects={onBackToProjects} activeWindow={id} onSelectWindow={onOpenWindow} />
             </MacWindow>
           );
         })}

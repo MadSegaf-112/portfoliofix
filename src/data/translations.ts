@@ -1,23 +1,14 @@
 import type {
   CurrentActivity,
   ExperienceItem,
-  JourneyStage,
-  OrganizationItem,
-  PersonalInterest,
   ProfileData,
-  ProudMoment,
   ValuePropItem,
 } from '@/types';
 import {
   aboutServices,
   currentActivities,
   experiences,
-  journeyStages,
-  organizations,
-  personalInterests,
-  portfolioStats,
   profile,
-  proudMoments,
   valuePropositions,
 } from './portfolio';
 
@@ -32,6 +23,15 @@ export type TranslationKey =
   | 'desktop.music'
   | 'desktop.github'
   | 'desktop.figma'
+  | 'desktop.engineering'
+  | 'about.featured'
+  | 'about.liveStatus'
+  | 'about.readCaseStudy'
+  | 'about.engineering'
+  | 'about.whatIDoSub'
+  | 'about.projectsSub'
+  | 'about.experienceSub'
+  | 'about.currentlySub'
   | 'dock.finder'
   | 'dock.notes'
   | 'dock.gallery'
@@ -50,6 +50,7 @@ export type TranslationKey =
   | 'about.viewProjects'
   | 'about.contactMe'
   | 'about.downloadResume'
+  | 'projects.additional'
   | 'projects.title'
   | 'projects.all'
   | 'projects.viewDetails'
@@ -102,25 +103,35 @@ export const translations: Record<'EN' | 'ID', Record<TranslationKey, string>> =
     'desktop.music': 'Music',
     'desktop.github': 'GitHub',
     'desktop.figma': 'Figma',
+    'desktop.engineering': 'Engineering',
+    'about.featured': 'Featured Production Project',
+    'about.liveStatus': 'Live in production · small scale',
+    'about.readCaseStudy': 'Read the case study',
+    'about.engineering': 'Engineering Approach',
+    'about.whatIDoSub': 'AI accelerates the work. The technical decisions and the quality stay mine.',
+    'about.projectsSub': 'Product engineering first, followed by earlier data and design work.',
+    'about.experienceSub': 'Where I have worked.',
+    'about.currentlySub': 'What I am building and learning now.',
     'dock.finder': 'Finder',
     'dock.notes': 'Notes',
     'dock.gallery': 'Gallery',
     'dock.movies': 'Movies',
     'dock.mail': 'Mail',
-    'about.role': 'Data Analyst & Information Systems Graduate',
+    'about.role': 'AI-Assisted Product Engineer',
     'about.education': 'Information Systems graduate from Universitas Negeri Semarang',
     'about.bio': "I'm Muhammad Assegaf, an Information Systems graduate with a strong interest in Data Analytics and digital product development. I enjoy turning complex data into clear insights, visualizations, and solutions that support better decision-making.",
-    'about.whatIDo': 'What I Do',
+    'about.whatIDo': 'How I Work',
     'about.myJourney': 'My Journey',
     'about.currently': 'Currently',
     'about.proudMoments': 'Key Milestones',
     'about.interests': 'Personal Interests',
-    'about.services': 'Services & Focus',
+    'about.services': 'What I Own',
     'about.stats': 'Portfolio Highlights',
     'about.viewProjects': 'View Projects',
     'about.contactMe': 'Get In Touch',
     'about.downloadResume': 'Download CV',
-    'projects.title': 'Featured Projects',
+    'projects.additional': 'More Projects — Data & Design',
+    'projects.title': 'Selected Projects',
     'projects.all': 'All',
     'projects.viewDetails': 'View Details',
     'projects.back': 'Back to Projects',
@@ -145,7 +156,7 @@ export const translations: Record<'EN' | 'ID', Record<TranslationKey, string>> =
     'gallery.prev': 'Previous',
     'gallery.next': 'Next',
     'contact.title': 'Get In Touch',
-    'contact.subtitle': 'Open for freelance & full-time opportunities',
+    'contact.subtitle': 'Open to Product Engineer roles',
     'contact.name': 'Your Name',
     'contact.email': 'Your Email',
     'contact.message': 'Your Message',
@@ -171,24 +182,34 @@ export const translations: Record<'EN' | 'ID', Record<TranslationKey, string>> =
     'desktop.music': 'Musik',
     'desktop.github': 'GitHub',
     'desktop.figma': 'Figma',
+    'desktop.engineering': 'Engineering',
+    'about.featured': 'Proyek Produksi Utama',
+    'about.liveStatus': 'Live di produksi · skala kecil',
+    'about.readCaseStudy': 'Baca studi kasus',
+    'about.engineering': 'Pendekatan Engineering',
+    'about.whatIDoSub': 'AI mempercepat pekerjaan. Keputusan teknis dan kualitasnya tetap tanggung jawab saya.',
+    'about.projectsSub': 'Proyek product engineering diutamakan, diikuti karya data dan desain sebelumnya.',
+    'about.experienceSub': 'Tempat saya bekerja.',
+    'about.currentlySub': 'Yang sedang saya bangun dan pelajari.',
     'dock.finder': 'Finder',
     'dock.notes': 'Catatan',
     'dock.gallery': 'Galeri',
     'dock.movies': 'Film',
     'dock.mail': 'Pesan',
-    'about.role': 'Data Analyst & Lulusan Sistem Informasi',
+    'about.role': 'AI-Assisted Product Engineer',
     'about.education': 'Lulusan Sistem Informasi dari Universitas Negeri Semarang',
     'about.bio': 'Saya Muhammad Assegaf, lulusan Sistem Informasi dengan minat mendalam pada Analitik Data dan pengembangan produk digital. Saya senang mengolah data kompleks menjadi wawasan yang jelas, visualisasi interaktif, dan solusi yang mendukung pengambilan keputusan berbasis data.',
-    'about.whatIDo': 'Fokus & Pendekatan',
+    'about.whatIDo': 'Cara Saya Bekerja',
     'about.myJourney': 'Perjalanan Profesional',
     'about.currently': 'Aktivitas Saat Ini',
     'about.proudMoments': 'Pencapaian Penting',
     'about.interests': 'Minat Pribadi',
-    'about.services': 'Layanan & Fokus',
+    'about.services': 'Yang Saya Tangani',
     'about.stats': 'Sorotan Portofolio',
     'about.viewProjects': 'Lihat Proyek',
     'about.contactMe': 'Hubungi Saya',
     'about.downloadResume': 'Unduh CV',
+    'projects.additional': 'Proyek Lainnya — Data & Desain',
     'projects.title': 'Proyek Pilihan',
     'projects.all': 'Semua',
     'projects.viewDetails': 'Lihat Detail',
@@ -214,7 +235,7 @@ export const translations: Record<'EN' | 'ID', Record<TranslationKey, string>> =
     'gallery.prev': 'Sebelumnya',
     'gallery.next': 'Berikutnya',
     'contact.title': 'Hubungi Saya',
-    'contact.subtitle': 'Terbuka untuk peluang freelance & purna waktu',
+    'contact.subtitle': 'Terbuka untuk peran Product Engineer',
     'contact.name': 'Nama Anda',
     'contact.email': 'Email Anda',
     'contact.message': 'Pesan Anda',
@@ -236,9 +257,9 @@ export const getLocalizedProfile = (lang: 'EN' | 'ID'): ProfileData => {
   if (lang === 'ID') {
     return {
       ...profile,
-      role: 'Data Analyst & Lulusan Sistem Informasi',
+      headline: 'Membangun Produk Nyata dengan AI-Assisted Engineering.',
       education: 'Lulusan Sistem Informasi dari Universitas Negeri Semarang',
-      bio: 'Saya Muhammad Assegaf, lulusan Sistem Informasi dengan minat mendalam pada Analitik Data dan pengembangan produk digital. Saya senang mengolah data kompleks menjadi wawasan yang jelas, visualisasi interaktif, dan solusi yang mendukung pengambilan keputusan berbasis data.',
+      bio: 'Saya membangun produk digital yang siap produksi dengan memadukan product thinking, fondasi software engineering, dan pengembangan berbantuan AI. Mulai dari arsitektur sistem dan desain database hingga implementasi, pengujian, dan keandalan di produksi.',
       location: 'Semarang, Jawa Tengah, Indonesia',
     };
   }
@@ -250,76 +271,32 @@ export const getLocalizedValueProps = (lang: 'EN' | 'ID'): ValuePropItem[] => {
   if (lang === 'ID') {
     return [
       {
-        id: 'analyze',
-        step: 1,
-        title: 'Menganalisis',
-        description:
-          'Saya mengeksplorasi data, mengidentifikasi pola, dan mengubah informasi kompleks menjadi wawasan yang jelas dan bermakna.',
-        iconName: 'analyze',
-      },
-      {
         id: 'understand',
-        step: 2,
-        title: 'Memahami',
+        step: 1,
+        title: 'Pahami & Spesifikasikan',
         description:
-          'Saya mendekati masalah dengan memahami konteks bisnis, kebutuhan pengguna, dan sistem terpadu di baliknya.',
+          'Menerjemahkan kebutuhan bisnis menjadi requirement teknis, model data, dan acceptance criteria sebelum kode ditulis.',
         iconName: 'understand',
       },
       {
         id: 'build',
-        step: 3,
-        title: 'Membangun',
+        step: 2,
+        title: 'Bangun dengan AI Agent',
         description:
-          'Saya mewujudkan ide dan wawasan menjadi produk digital, prototipe, dashboard analitik, dan solusi praktis.',
+          'Mendelegasikan implementasi yang terukur ke Claude Code dan Codex, dengan arsitektur dan batasan yang sudah saya tentukan.',
         iconName: 'build',
+      },
+      {
+        id: 'review',
+        step: 3,
+        title: 'Review & Bertanggung Jawab',
+        description:
+          'Membaca setiap perubahan yang dihasilkan, menolak yang salah, memverifikasi hasil, dan bertanggung jawab atas apa yang dirilis.',
+        iconName: 'review',
       },
     ];
   }
   return valuePropositions;
-};
-
-// Localized Journey Stages
-export const getLocalizedJourneyStages = (lang: 'EN' | 'ID'): JourneyStage[] => {
-  if (lang === 'ID') {
-    return [
-      {
-        id: 'info-systems',
-        stage: 'Sistem Informasi',
-        description:
-          'Fondasi dalam memahami keterhubungan antara teknologi, proses bisnis, kebutuhan pengguna, dan arsitektur sistem informasi.',
-        iconName: 'systems',
-      },
-      {
-        id: 'ui-ux-product',
-        stage: 'UI/UX & Produk Digital',
-        description:
-          'Mengeksplorasi pengalaman digital, desain antarmuka, pemikiran produk, dan mengubah ide menjadi solusi yang mudah digunakan.',
-        iconName: 'design',
-      },
-      {
-        id: 'business-thinking',
-        stage: 'Bisnis & Pemikiran Sistem',
-        description:
-          'Mengembangkan perspektif holistik terhadap permasalahan bisnis, kebutuhan sistem, alur proses, dan bagaimana teknologi mendukung solusi.',
-        iconName: 'business',
-      },
-      {
-        id: 'data-analytics',
-        stage: 'Analisis Data & Visualisasi',
-        description:
-          'Fokus pada penemuan wawasan dari data, pembuatan dashboard interaktif, dan pemanfaatan informasi untuk pengambilan keputusan yang lebih baik.',
-        iconName: 'analytics',
-      },
-      {
-        id: 'modern-ai',
-        stage: 'Eksplorasi AI & Alat Modern',
-        description:
-          'Memanfaatkan teknologi AI terkini dan alat modern untuk mempercepat riset, efisiensi alur kerja, dan perancangan produk cerdas.',
-        iconName: 'ai',
-      },
-    ];
-  }
-  return journeyStages;
 };
 
 // Localized Current Activities
@@ -327,32 +304,32 @@ export const getLocalizedCurrentActivities = (lang: 'EN' | 'ID'): CurrentActivit
   if (lang === 'ID') {
     return [
       {
-        id: 'learning',
-        category: 'Learning',
-        title: 'Penguasaan Data & Analitik',
-        description: 'SQL, Python, Analitik Data, dan teknologi modern yang mendukung pemecahan masalah berbasis data.',
-        iconName: 'brain',
-      },
-      {
         id: 'building',
         category: 'Building',
-        title: 'Inisiatif GafLabs',
-        description: 'Membangun GafLabs — inisiatif yang berfokus pada pengembangan berbagai aplikasi bertenaga AI.',
+        title: 'ABNA Commerce',
+        description: 'Memelihara dan mengembangkan platform e-commerce ABNA yang sudah live, sebagai satu-satunya engineer.',
         iconName: 'rocket',
         isFeatured: true,
       },
       {
+        id: 'learning',
+        category: 'Learning',
+        title: 'Automated Testing',
+        description: 'Membangun cakupan unit, integration, dan end-to-end test yang nyata — area yang paling serius sedang saya perkuat.',
+        iconName: 'brain',
+      },
+      {
         id: 'exploring',
         category: 'Exploring',
-        title: 'Eksplorasi AI & Produk Digital',
-        description: 'Mengeksplorasi keterpaduan antara AI, pengembangan web, produk digital, dan analitik data.',
+        title: 'AI-Assisted Engineering',
+        description: 'Menyempurnakan cara saya menyusun spesifikasi, mendelegasikan, dan me-review pekerjaan AI coding agent.',
         iconName: 'telescope',
       },
       {
         id: 'looking-for',
         category: 'Looking For',
-        title: 'Peluang Berdampak',
-        description: 'Peluang untuk belajar, berkontribusi, dan berkembang di lingkungan teknologi dan produk digital.',
+        title: 'Peran Product Engineering',
+        description: 'Tim tempat saya bisa memegang kualitas produk dari awal hingga akhir dan terus memperkuat fondasi engineering.',
         iconName: 'briefcase',
       },
     ];
@@ -367,22 +344,21 @@ export const getLocalizedExperiences = (lang: 'EN' | 'ID'): ExperienceItem[] => 
       if (exp.company === 'Abna Parfumatique') {
         return {
           ...exp,
-          role: 'Product Engineer',
+          period: 'Sep 2026 – Sekarang',
           description:
-            'Mengembangkan produk digital dan sistem internal untuk Abna Parfumatique, termasuk ABNA Commerce, ABNA PICKS, sistem CRM, dan payroll. Memanfaatkan AI coding tools seperti Codex dan Claude Code sebagai partner dalam proses pengembangan produk.',
+            'Satu-satunya engineer untuk ABNA Commerce, platform e-commerce yang sudah live di abna.id, dibangun dari nol: desain UI/UX, desain database, system flow UML, dan pengembangan dengan Claude Code dan Codex. Juga mengembangkan ABNA PICKS serta sistem bisnis internal (CRM dan payroll).',
           highlights: [
-            'Mengembangkan ABNA Commerce, platform e-commerce untuk bisnis parfum.',
-            'Membangun ABNA PICKS, platform rekomendasi parfum berbasis AI dan customer intelligence.',
-            'Mengembangkan sistem pendukung bisnis, termasuk CRM dan payroll.',
-            'Memanfaatkan Codex dan Claude Code sebagai partner coding berbasis AI untuk implementasi, iterasi, dan debugging.',
+            'Merancang dan membangun ABNA Commerce sendiri, dari requirement dan system flow UML hingga skema database, UI/UX, dan implementasi.',
+            'Memodelkan data commerce di Supabase PostgreSQL dan menerapkan kontrol akses dengan Row Level Security di setiap tabel.',
+            'Mengintegrasikan Midtrans untuk pembayaran dan Biteship untuk pengiriman ke dalam alur checkout.',
+            'Menggunakan Claude Code dan Codex untuk mengimplementasikan pekerjaan yang terukur, dan me-review setiap perubahan sebelum dirilis.',
+            'Membangun ABNA PICKS, platform rekomendasi parfum dan customer intelligence, serta sistem CRM dan payroll.',
           ],
         };
       }
       if (exp.company.includes('Pertamina')) {
         return {
           ...exp,
-          role: 'Data Analyst & Web Developer',
-          period: '2023 – 2024',
           description:
             'Mengolah dataset operasional inventaris dan tenaga kerja, merancang dashboard analitik untuk pemantauan aset, serta membangun sistem manajemen aset IT internal berbasis web.',
           highlights: [
@@ -398,111 +374,30 @@ export const getLocalizedExperiences = (lang: 'EN' | 'ID'): ExperienceItem[] => 
   return experiences;
 };
 
-// Localized Organizations
-export const getLocalizedOrganizations = (lang: 'EN' | 'ID'): OrganizationItem[] => {
-  if (lang === 'ID') {
-    return organizations.map((org) => ({
-      ...org,
-      period: org.period ? org.period.replace('Present', 'Sekarang') : undefined,
-    }));
-  }
-  return organizations;
-};
-
-// Localized Proud Moments
-export const getLocalizedProudMoments = (lang: 'EN' | 'ID'): ProudMoment[] => {
-  if (lang === 'ID') {
-    return proudMoments.map((item) => {
-      if (item.id === 'pertamina') {
-        return {
-          ...item,
-          title: 'Dampak Nyata di Pertamina Patra Niaga',
-          description:
-            'Berhasil menganalisis data operasional aset dan membangun sistem web manajemen aset IT internal yang mempercepat rekapitulasi data.',
-          category: 'Karier & Analitik',
-        };
-      }
-      if (item.id === 'grad') {
-        return {
-          ...item,
-          title: 'Kelulusan Sarjana Sistem Informasi',
-          description:
-            'Menyelesaikan studi sarjana di Universitas Negeri Semarang dengan fokus pada sistem informasi bisnis, analitik data, dan produk digital.',
-          category: 'Pendidikan',
-        };
-      }
-      if (item.id === 'competitions') {
-        return {
-          ...item,
-          title: 'Kompetisi Bisnis & UI/UX Nasional',
-          description:
-            'Mengikuti berbagai kompetisi perencanaan bisnis dan desain UI/UX tingkat nasional untuk mengasah kemampuan pemecahan masalah.',
-          category: 'Pencapaian',
-        };
-      }
-      return item;
-    });
-  }
-  return proudMoments;
-};
-
-// Localized Personal Interests
-export const getLocalizedPersonalInterests = (lang: 'EN' | 'ID'): PersonalInterest[] => {
-  if (lang === 'ID') {
-    return [
-      {
-        id: 'films',
-        emoji: '🎬',
-        title: 'Film & Sinema',
-        description: 'Menikmati cerita, sinematografi, dan menyelami berbagai perspektif melalui karya film.',
-      },
-      {
-        id: 'music',
-        emoji: '🎵',
-        title: 'Musik',
-        description: 'Mendengarkan The Strokes, The Beatles, Radiohead, dan musik indie rock.',
-      },
-      {
-        id: 'ideas',
-        emoji: '☕',
-        title: 'Membangun Ide',
-        description: 'Menikmati proses merealisasikan gagasan konseptual menjadi produk praktis.',
-      },
-      {
-        id: 'training',
-        emoji: '🏋️',
-        title: 'Olahraga & Kebugaran',
-        description: 'Menjaga kebugaran fisik dan membangun gaya hidup yang lebih sehat dan berenergi.',
-      },
-    ];
-  }
-  return personalInterests;
-};
-
 // Localized Services
 export const getLocalizedServices = (lang: 'EN' | 'ID') => {
   if (lang === 'ID') {
     return [
       {
-        id: 'data-analysis',
-        title: 'Analisis Data',
+        id: 'product-system',
+        title: 'Desain Produk & Sistem',
         description:
-          'Mengolah data mentah dan kompleks menjadi wawasan bermakna untuk mendukung keputusan bisnis yang lebih tepat.',
-        iconName: 'analysis' as const,
-      },
-      {
-        id: 'dashboard-viz',
-        title: 'Dashboard & Visualisasi Data',
-        description:
-          'Merancang dashboard interaktif, jelas, dan informatif yang mempermudah pemahaman data secara visual.',
-        iconName: 'dashboard' as const,
-      },
-      {
-        id: 'digital-product',
-        title: 'Produk Digital & Pengembangan Web',
-        description:
-          'Merancang dan membangun produk digital serta pengalaman web dengan fokus pada kemudahan penggunaan dan fungsionalitas.',
+          'Requirement, alur UX, system flow UML, dan desain database — diputuskan sebelum implementasi dimulai.',
         iconName: 'product' as const,
+      },
+      {
+        id: 'ai-implementation',
+        title: 'Implementasi Berbantuan AI',
+        description:
+          'Fitur Next.js, TypeScript, dan Supabase yang dikerjakan bersama AI coding agent dengan batasan teknis yang jelas.',
+        iconName: 'code' as const,
+      },
+      {
+        id: 'quality',
+        title: 'Kualitas & Tanggung Jawab Produksi',
+        description:
+          'Code review, kontrol akses dengan Row Level Security, pengecekan integrasi, dan tanggung jawab atas apa yang live.',
+        iconName: 'shield' as const,
       },
     ];
   }
@@ -518,12 +413,7 @@ export const getLocalizedData = (lang: 'EN' | 'ID') => {
     services: getLocalizedServices(lang),
     projects: getLocalizedProjects(lang),
     valueProps: getLocalizedValueProps(lang),
-    journeyStages: getLocalizedJourneyStages(lang),
     currentActivities: getLocalizedCurrentActivities(lang),
     experiences: getLocalizedExperiences(lang),
-    organizations: getLocalizedOrganizations(lang),
-    proudMoments: getLocalizedProudMoments(lang),
-    personalInterests: getLocalizedPersonalInterests(lang),
-    portfolioStats,
   };
 };

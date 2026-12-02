@@ -8,6 +8,7 @@ import {
   type MotionValue,
 } from 'framer-motion';
 import {
+  DockEngineeringIcon,
   DockFinderIcon,
   DockMailIcon,
   DockMoviesIcon,
@@ -37,6 +38,12 @@ const DOCK_ITEMS: DockItemConfig[] = [
     title: 'Finder',
     ariaLabel: 'Open Projects (Finder)',
     icon: DockFinderIcon,
+  },
+  {
+    id: 'engineering',
+    title: 'Engineering',
+    ariaLabel: 'Open Engineering Approach',
+    icon: DockEngineeringIcon,
   },
   {
     id: 'experience',

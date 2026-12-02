@@ -1,6 +1,6 @@
 import type { LucideIcon } from 'lucide-react';
 
-export type AppId = 'about' | 'projects' | 'experience' | 'gallery' | 'contact' | 'resume' | 'skills';
+export type AppId = 'about' | 'projects' | 'experience' | 'gallery' | 'contact' | 'resume' | 'skills' | 'engineering';
 
 export interface WindowPosition {
   x: number;
@@ -277,6 +277,7 @@ export interface Project {
   title: string;
   subtitle?: string;
   category: ProjectCategory;
+  summary?: string;
   description: string;
   role?: string;
   projectType?: string;
@@ -336,7 +337,7 @@ export interface ValuePropItem {
   step: number;
   title: string;
   description: string;
-  iconName: 'analyze' | 'understand' | 'build';
+  iconName: 'understand' | 'build' | 'review';
 }
 
 export interface JourneyStage {
@@ -382,6 +383,7 @@ export interface PersonalInterest {
 export interface ProfileData {
   name: string;
   role: string;
+  headline: string;
   education: string;
   bio: string;
   email: string;

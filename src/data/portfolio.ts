@@ -5,21 +5,15 @@ import {
   Laptop,
   Mail,
   UserRound,
+  Workflow,
 } from 'lucide-react';
 import type {
   AppConfig,
   AppId,
   CurrentActivity,
   ExperienceItem,
-  JourneyStage,
-  OrganizationItem,
-  PersonalInterest,
-  PortfolioStat,
   ProfileData,
   Project,
-  ProjectCategory,
-  ProudMoment,
-  SkillCategory,
   ValuePropItem,
 } from '@/types';
 
@@ -28,230 +22,112 @@ export const resumeData = {
   downloadName: 'CV_MUHAMMAD_ASSEGAF_2026.pdf',
 };
 
+export const links = {
+  github: 'https://github.com/MadSegaf-112',
+  githubLabel: 'github.com/MadSegaf-112',
+  abna: 'https://abna.id/',
+  abnaLabel: 'abna.id',
+  portfolio: 'https://muhammadassegafportfoliov2.netlify.app/',
+  portfolioLabel: 'muhammadassegafportfoliov2.netlify.app',
+};
+
 export const profile: ProfileData = {
   name: 'Muhammad Assegaf',
-  role: 'Product Engineer, AI-Powered Business Systems Developer & Data Analyst',
+  role: 'AI-Assisted Product Engineer',
+  headline: 'Building Real Products with AI-Assisted Engineering.',
   education: 'Information Systems graduate from Universitas Negeri Semarang',
-  bio: "I'm Muhammad Assegaf, an Information Systems graduate focused on building digital products and AI-powered business solutions. I develop e-commerce platforms, intelligent recommendation systems, and business applications that solve real-world problems. Combining product thinking, UI/UX, and software development, I leverage AI coding tools to build, iterate, and improve scalable digital solutions.",
+  bio: 'I build production-ready digital products by combining product thinking, software engineering fundamentals, and AI-assisted development. From system architecture and database design to implementation, testing, and production reliability.',
   email: 'massegaf208@gmail.com',
   linkedin: 'linkedin.com/in/madsegaf',
-  linkedinUrl: 'https://linkedin.com/in/madsegaf',
+  linkedinUrl: 'https://www.linkedin.com/in/madsegaf/',
   location: 'Semarang, Central Java, Indonesia',
   resumeUrl: resumeData.file,
 };
 
 export const valuePropositions: ValuePropItem[] = [
   {
-    id: 'analyze',
-    step: 1,
-    title: 'Analyze',
-    description:
-      'I explore data, identify patterns, and turn complex information into clear and meaningful insights.',
-    iconName: 'analyze',
-  },
-  {
     id: 'understand',
-    step: 2,
-    title: 'Understand',
+    step: 1,
+    title: 'Understand & Specify',
     description:
-      'I approach problems by understanding the business context, user needs, and systems behind them.',
+      'Turn a business need into technical requirements, a data model, and acceptance criteria before any code is written.',
     iconName: 'understand',
   },
   {
     id: 'build',
-    step: 3,
-    title: 'Build',
+    step: 2,
+    title: 'Build with AI Agents',
     description:
-      'I turn ideas and insights into digital products, prototypes, dashboards, and practical solutions.',
+      'Delegate scoped implementation to Claude Code and Codex, with the architecture and constraints already decided.',
     iconName: 'build',
   },
-];
-
-export const journeyStages: JourneyStage[] = [
   {
-    id: 'info-systems',
-    stage: 'Information Systems',
+    id: 'review',
+    step: 3,
+    title: 'Review & Own',
     description:
-      'Foundation in understanding how technology, business processes, users, and information systems connect.',
-    iconName: 'systems',
-  },
-  {
-    id: 'ui-ux-product',
-    stage: 'UI/UX & Digital Product',
-    description:
-      'Exploring digital experiences, interface design, product thinking, and turning ideas into usable solutions.',
-    iconName: 'design',
-  },
-  {
-    id: 'business-thinking',
-    stage: 'Business & Systems Thinking',
-    description:
-      'Developing a broader perspective on business problems, requirements, processes, and how technology can support solutions.',
-    iconName: 'business',
-  },
-  {
-    id: 'data-analytics',
-    stage: 'Data Analytics',
-    description:
-      'Focusing on uncovering insights from data, visualization, dashboards, and using information to support better decisions.',
-    iconName: 'analytics',
-  },
-  {
-    id: 'building-ai',
-    stage: 'Building with AI',
-    description:
-      'Exploring how AI can accelerate learning, development, and the creation of practical digital products.',
-    iconName: 'ai',
-  },
-];
-
-export const portfolioStats: PortfolioStat[] = [
-  {
-    id: 'projects',
-    value: '7',
-    label: 'Featured Projects',
-    caption: 'Analytics, UI/UX & Web',
-  },
-  {
-    id: 'apps',
-    value: '5',
-    label: 'Core Portfolio Apps',
-    caption: 'macOS Native Experience',
-  },
-  {
-    id: 'leadership',
-    value: '4+',
-    label: 'Leadership & Org Roles',
-    caption: 'University & Community',
-  },
-  {
-    id: 'domains',
-    value: '3',
-    label: 'Integrated Disciplines',
-    caption: 'Data, Product & Code',
-  },
-];
-
-export const proudMoments: ProudMoment[] = [
-  {
-    id: 'duta-fmipa',
-    title: 'Duta FMIPA 2024',
-    organization: 'Faculty of Mathematics & Natural Sciences, UNNES',
-    period: '2024',
-    description:
-      'Representing the Faculty of Mathematics and Natural Sciences at Universitas Negeri Semarang through communication, representation, and faculty engagement.',
-    accentColor: 'emerald',
-  },
-  {
-    id: 'kadiv-kominfo',
-    title: 'Head of Communication & Information Division',
-    organization: 'HIMA Ilkom UNNES',
-    period: '2023 – 2024',
-    description:
-      'Led the Communication and Information division while contributing to digital communication, social media management, and major organizational programs.',
-    mentionItems: [
-      'Grand Launching',
-      'Buletin Ilkom "Raccontare"',
-      'Grand Closing',
-    ],
-    accentColor: 'blue',
-  },
-  {
-    id: 'ppk-ormawa-empowerment',
-    title: 'PPK Ormawa Community Empowerment',
-    organization: 'PPK Ormawa UNNES',
-    period: '2023',
-    description:
-      'Collaborated with student organization members to execute community empowerment programs, field surveys, and public digital outreach initiatives.',
-    accentColor: 'amber',
+      'Read every generated change, reject what is wrong, verify the result, and stay accountable for what ships.',
+    iconName: 'review',
   },
 ];
 
 export const currentActivities: CurrentActivity[] = [
   {
-    id: 'learning',
-    category: 'Learning',
-    title: 'Data & Analytics Mastery',
-    description:
-      'SQL, Python, Data Analytics, and modern technologies that support better data-driven problem solving.',
-    iconName: 'brain',
-  },
-  {
     id: 'building',
     category: 'Building',
-    title: 'GafLabs Initiative',
+    title: 'ABNA Commerce',
     description:
-      'Trying to build GafLabs — a company focused on developing various AI-powered applications.',
+      'Maintaining and extending the live ABNA e-commerce platform as its sole engineer.',
     iconName: 'rocket',
     isFeatured: true,
   },
   {
+    id: 'learning',
+    category: 'Learning',
+    title: 'Automated Testing',
+    description:
+      'Building real unit, integration, and end-to-end test coverage — the area I am working hardest to strengthen.',
+    iconName: 'brain',
+  },
+  {
     id: 'exploring',
     category: 'Exploring',
-    title: 'AI & Digital Product Horizons',
+    title: 'AI-Assisted Engineering',
     description:
-      'Exploring the intersection of AI, web development, digital products, and data.',
+      'Refining how I specify, delegate, and review work done by AI coding agents.',
     iconName: 'telescope',
   },
   {
     id: 'looking-for',
     category: 'Looking For',
-    title: 'Impactful Opportunities',
+    title: 'Product Engineering Roles',
     description:
-      'Opportunities to learn, contribute, and grow in data, technology, and digital product environments.',
+      'A team where I can own product quality end to end and keep growing my engineering fundamentals.',
     iconName: 'briefcase',
-  },
-];
-
-export const personalInterests: PersonalInterest[] = [
-  {
-    id: 'films',
-    emoji: '🎬',
-    title: 'Films',
-    description:
-      'Enjoying stories, cinematography, and getting immersed in different worlds through film.',
-  },
-  {
-    id: 'music',
-    emoji: '🎵',
-    title: 'Music',
-    description: 'Listening to The Strokes, The Beatles, Radiohead, and indie rock.',
-  },
-  {
-    id: 'ideas',
-    emoji: '☕',
-    title: 'Building Ideas',
-    description: 'Enjoying the process of turning ideas into practical products.',
-  },
-  {
-    id: 'training',
-    emoji: '🏋️',
-    title: 'Training',
-    description: 'Staying active and building a healthier lifestyle.',
   },
 ];
 
 export const aboutServices = [
   {
-    id: 'data-analysis',
-    title: 'Data Analysis',
+    id: 'product-system',
+    title: 'Product & System Design',
     description:
-      'Transforming raw and complex data into meaningful insights to support better business decisions.',
-    iconName: 'analysis' as const,
-  },
-  {
-    id: 'dashboard-viz',
-    title: 'Dashboard & Data Visualization',
-    description:
-      'Creating clear, interactive, and insightful dashboards that make data easier to understand.',
-    iconName: 'dashboard' as const,
-  },
-  {
-    id: 'digital-product',
-    title: 'Digital Product & Web Development',
-    description:
-      'Designing and building digital products and web experiences with a focus on usability and functionality.',
+      'Requirements, UX flows, UML system flows, and database design — decided before implementation starts.',
     iconName: 'product' as const,
+  },
+  {
+    id: 'ai-implementation',
+    title: 'AI-Assisted Implementation',
+    description:
+      'Next.js, TypeScript, and Supabase features delivered with AI coding agents under clear technical constraints.',
+    iconName: 'code' as const,
+  },
+  {
+    id: 'quality',
+    title: 'Quality & Production Ownership',
+    description:
+      'Code review, access control with Row Level Security, integration checks, and responsibility for what goes live.',
+    iconName: 'shield' as const,
   },
 ];
 
@@ -291,6 +167,13 @@ export const apps: Record<AppId, AppConfig> = {
     windowTitle: 'Life Dump — Gallery',
     defaultPosition: { x: 100, y: 50 },
   },
+  engineering: {
+    id: 'engineering',
+    label: 'Engineering',
+    icon: Workflow,
+    windowTitle: 'Engineering Approach',
+    defaultPosition: { x: 140, y: 70 },
+  },
   contact: {
     id: 'contact',
     label: 'Contact',
@@ -307,25 +190,19 @@ export const apps: Record<AppId, AppConfig> = {
   },
 };
 
-export const dockAppIds: AppId[] = [
-  'projects',
-  'experience',
-  'gallery',
-  'about',
-  'contact',
-];
-
 export const experiences: ExperienceItem[] = [
   {
     company: 'Abna Parfumatique',
     role: 'Product Engineer',
+    period: 'Sep 2026 – Present',
     description:
-      'Develops digital products and internal systems for Abna Parfumatique, including ABNA Commerce, ABNA PICKS, CRM, and payroll systems. Uses AI coding tools such as Codex and Claude Code as development partners throughout product implementation.',
+      'Sole engineer for ABNA Commerce, the live e-commerce platform at abna.id, built from scratch: UI/UX design, database design, UML system flows, and development with Claude Code and Codex. Also develops ABNA PICKS and internal business systems (CRM and payroll).',
     highlights: [
-      'Develops ABNA Commerce, an e-commerce platform for the fragrance business.',
-      'Builds ABNA PICKS, an AI-powered fragrance recommendation and customer intelligence platform.',
-      'Develops supporting business systems, including CRM and payroll.',
-      'Uses Codex and Claude Code as AI coding partners for implementation, iteration, and debugging.',
+      'Designed and built ABNA Commerce alone, from requirements and UML system flows to database schema, UI/UX, and implementation.',
+      'Modelled the commerce data in Supabase PostgreSQL and enforced access with Row Level Security on every table.',
+      'Integrated Midtrans for payment and Biteship for shipping into the checkout flow.',
+      'Uses Claude Code and Codex to implement scoped work, and reviews every generated change before it ships.',
+      'Builds ABNA PICKS, a fragrance recommendation and customer intelligence platform, plus CRM and payroll systems.',
     ],
   },
   {
@@ -368,96 +245,255 @@ export const experiences: ExperienceItem[] = [
   },
 ];
 
-export const organizations: OrganizationItem[] = [
-  {
-    id: 'hima-ilkom',
-    organization: 'HIMA Ilkom UNNES',
-    role: 'Head of Communication & Information Division (Kadiv Kominfo)',
-    period: '2023 – 2024',
-    initials: 'HI',
-    description:
-      'Led the division in managing organizational digital communication channels and social media, spearheading publication programs including Buletin Ilkom "Raccontare", Grand Launching, and Grand Closing.',
-  },
-  {
-    id: 'duta-fmipa',
-    organization: 'Duta FMIPA 2024',
-    role: 'Student Ambassador',
-    period: '2024',
-    initials: 'FM',
-    description:
-      'Represented the Faculty of Mathematics and Natural Sciences as a student ambassador, actively engaging in institutional communication, event representation, and faculty promotion activities.',
-  },
-  {
-    id: 'ppk-ormawa',
-    organization: 'PPK Ormawa',
-    role: 'Community Empowerment Initiative Member',
-    period: '2023',
-    initials: 'PPK',
-    description:
-      'Collaborated in the student organization community empowerment program, executing community development initiatives, field surveys, and digital outreach workshops.',
-  },
-  {
-    id: 'al-husna',
-    organization: 'Rohis Al Husna FMIPA',
-    role: 'Media & Creative Publication Staff',
-    period: '2022 – 2023',
-    initials: 'AH',
-    description:
-      'Managed organizational digital media publications, designed creative campaign assets, and supported public relations communication across departmental events.',
-  },
-];
-
-export const skillCategories: SkillCategory[] = [
-  {
-    category: 'Data Analytics',
-    items: [
-      'Data Analysis',
-      'Data Cleaning',
-      'Exploratory Data Analysis',
-      'Business Insights',
-      'Data Visualization',
-    ],
-  },
-  {
-    category: 'Tools',
-    items: [
-      'SQL / MySQL',
-      'Microsoft Excel',
-      'Python',
-      'Power BI',
-      'Tableau',
-    ],
-  },
-  {
-    category: 'Data Libraries',
-    items: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn'],
-  },
-  {
-    category: 'Product & Development',
-    items: [
-      'Figma',
-      'UI/UX Design',
-      'Prototyping',
-      'Next.js',
-      'Web Development',
-    ],
-  },
-];
-
-export const projectCategories: ('All' | ProjectCategory)[] = [
-  'All',
-  'Product Development',
-  'Data Analytics',
-  'Data Visualization',
-  'Dashboard',
-  'UI/UX & Product',
-  'UI/UX & Product Design',
-  'UI/UX Design / Product Design / Mobile Application',
-  'Web / Product Development',
-  'Digital Product',
-];
-
 export const projects: Project[] = [
+  {
+    id: 'abna-commerce',
+    title: 'ABNA Commerce',
+    subtitle: 'Production E-commerce Platform for Fragrance Retail · Live, small scale',
+    category: 'Product Engineering',
+    role: 'Sole Product Engineer · UI/UX, Database, System Design & Development',
+    projectType: 'Single-Seller E-commerce Platform',
+    year: '2026',
+    client: 'ABNA Parfum',
+    summary:
+      'A live single-seller e-commerce platform for a fragrance brand. I designed and built it alone from scratch — UI/UX, UML system flows, database, and implementation with Claude Code and Codex.',
+    description:
+      'ABNA Commerce is the e-commerce platform behind abna.id, live in production at a small scale. I built it alone from scratch: UI/UX design, UML system flows, database design, and development with AI coding agents.\n\nIt covers fragrance-specific product discovery, variant-level products, cart and checkout, payment through Midtrans, and shipping through Biteship — on a Next.js and Supabase stack with Row Level Security enforcing who can read and change what.',
+    coverImage: '/images/abna%20commerce/abna%20hero%20section.webp',
+    image: '/images/abna%20commerce/abna%20hero%20section.webp',
+    images: [
+      '/images/abna%20commerce/abna%20hero%20section.webp',
+      '/images/abna%20commerce/abna%20product%20section.webp',
+      '/images/abna%20commerce/abna%20katalog.webp',
+      '/images/abna%20commerce/abna%20product%20detail.png',
+      '/images/abna%20commerce/abna%20product%20detail%202.webp',
+      '/images/abna%20commerce/abna%20cart.png',
+    ],
+    visitUrl: 'https://abna.id/',
+    externalUrl: 'https://abna.id/',
+    links: {
+      live: 'https://abna.id/',
+    },
+    tools: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Supabase',
+      'PostgreSQL',
+      'Midtrans',
+      'Biteship',
+      'Claude Code',
+      'Codex',
+    ],
+    technologies: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Supabase Auth',
+      'PostgreSQL',
+      'Row Level Security',
+      'REST API',
+      'Midtrans',
+      'Biteship',
+      'Claude Code',
+      'Codex',
+    ],
+    highlights: [
+      'Live in production at abna.id, at a small scale.',
+      'Built alone from scratch: UI/UX, UML system flows, database design, and development.',
+      'Row Level Security on every table: public catalog reads, customers limited to their own data, admin-only writes.',
+      'Midtrans payment and Biteship shipping integrated into checkout.',
+      'Implemented with Claude Code and Codex; every generated change reviewed before it ships.',
+    ],
+    caseStudy: {
+      overview: {
+        heading: 'Overview',
+        content:
+          'ABNA Commerce is the online store for ABNA Parfum, live at abna.id and currently running at a small scale.\n\nI am the only engineer on it. I designed the UI/UX, wrote the UML system flows, designed the database, and built the application — using Claude Code and Codex to implement work that I specified and reviewed.',
+        workflowSteps: [
+          'Requirements',
+          'UML & Data Model',
+          'UI/UX Design',
+          'AI-Assisted Build',
+          'Review & Release',
+        ],
+      },
+      problem: {
+        heading: 'Business Problem',
+        content:
+          'A fragrance brand selling online needs more than a generic product grid. Customers choose perfume by character — fragrance family, notes, occasion — and buy a specific bottle size. The business needs to manage that catalog, take payment, and ship orders without manual hand-offs.',
+        questions: [
+          'How do customers find a scent when they cannot smell it?',
+          'How is one perfume sold in several sizes, each with its own price and stock?',
+          'How do payment and shipping connect to an order without manual work?',
+          'Who is allowed to read or change products, orders, and customer data?',
+        ],
+      },
+      featureShowcases: {
+        heading: 'Product Experience',
+        intro:
+          'Screenshots from the live storefront.',
+        features: [
+          {
+            title: '1. Fragrance Discovery & Catalog',
+            description:
+              'Customers filter the catalog by fragrance family, top, middle, and base notes, occasion, and gender.',
+            image: '/images/abna%20commerce/abna%20katalog.webp',
+            imageAlt: 'ABNA Parfum catalog with fragrance filters and product cards',
+          },
+          {
+            title: '2. Curated Product Sections',
+            description:
+              'The storefront presents curated collections as part of the shopping experience.',
+            image: '/images/abna%20commerce/abna%20product%20section.webp',
+            imageAlt: 'Curated fragrance product section on the ABNA storefront',
+          },
+          {
+            title: '3. Product Detail & Variant Selection',
+            description:
+              'Each product page shows its variants — bottle sizes with their own price — so the customer picks exactly what they buy.',
+            image: '/images/abna%20commerce/abna%20product%20detail.png',
+            imageAlt: 'ABNA Parfum product detail page with variant selection',
+          },
+          {
+            title: '4. Fragrance Notes & Product Story',
+            description:
+              'Fragrance layers are explained so customers understand the character of a scent before buying.',
+            image: '/images/abna%20commerce/abna%20product%20detail%202.webp',
+            imageAlt: 'Fragrance notes and product storytelling on ABNA Commerce',
+          },
+          {
+            title: '5. Cart & Purchase Review',
+            description:
+              'The cart lets customers review products and quantities before checkout.',
+            image: '/images/abna%20commerce/abna%20cart.png',
+            imageAlt: 'ABNA Commerce cart with selected products and checkout summary',
+          },
+        ],
+      },
+      technicalArchitecture: {
+        heading: 'Technical Solution',
+        content:
+          'Next.js and React render the storefront, account, and checkout. Supabase provides PostgreSQL, authentication, and Row Level Security, so access rules live in the database rather than only in application code. Midtrans and Biteship are third-party services the checkout integrates with for payment and shipping.',
+        tags: [
+          {
+            category: 'Frontend',
+            items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+          },
+          {
+            category: 'Data & Auth',
+            items: ['Supabase PostgreSQL', 'Supabase Auth', 'Row Level Security'],
+          },
+          {
+            category: 'Third-Party Integrations',
+            items: ['Midtrans (payment)', 'Biteship (shipping)'],
+          },
+          {
+            category: 'AI Coding Agents',
+            items: ['Claude Code', 'Codex'],
+          },
+        ],
+      },
+      sections: [
+        {
+          heading: 'System Architecture',
+          intro: 'Three layers, each with a clear owner.',
+          items: [
+            {
+              title: 'Application — Next.js',
+              description:
+                'Storefront, catalog, product detail, cart, account, and checkout. Designed and built by me.',
+            },
+            {
+              title: 'Data & access — Supabase',
+              description:
+                'PostgreSQL for the catalog and orders, Supabase Auth for sign-in, and Row Level Security policies on every table.',
+            },
+            {
+              title: 'External services — Midtrans & Biteship',
+              description:
+                'Payment processing and shipping are run by these providers. My work is the integration into the order flow.',
+            },
+          ],
+        },
+        {
+          heading: 'Database Design',
+          intro:
+            'Shown at the level of design decisions, not the production schema.',
+          items: [
+            {
+              title: 'Product and variant are separate',
+              description:
+                'A perfume is one product; each bottle size is a variant with its own price and stock. Stock has a database check so it cannot go below zero.',
+            },
+            {
+              title: 'Orders keep a price snapshot',
+              description:
+                'Each order item stores the price at the moment of purchase, so later catalog price changes never rewrite past orders.',
+            },
+            {
+              title: 'States are constrained in the database',
+              description:
+                'Order status and payment status only accept a fixed set of values, and quantities must be positive — invalid data is rejected at the source.',
+            },
+            {
+              title: 'Roles live in their own table',
+              description:
+                'Admin access comes from a separate roles table instead of a flag on the customer profile.',
+            },
+          ],
+        },
+        {
+          heading: 'Security & Reliability',
+          items: [
+            {
+              title: 'Row Level Security on every table',
+              description:
+                'Row Level Security policies restrict database access by user and role. Their effectiveness depends on correct policies and access paths, and requires authorization testing.',
+            },
+            {
+              title: 'Least privilege by default',
+              description:
+                'Anyone can read the catalog. Customers can read and create only their own orders and profile. Only admins can change products, variants, and order status.',
+            },
+            {
+              title: 'Third-party boundaries',
+              description:
+                'Payment and shipping run on Midtrans and Biteship. I own how ABNA calls them and handles their results, not their internal processing.',
+            },
+          ],
+        },
+        {
+          heading: 'How AI Was Used',
+          content:
+            'I used Claude Code and Codex as implementation partners. The repository keeps written instructions for both agents (AGENTS.md and CLAUDE.md), alongside a requirements spec, database schema, a schema review, and a codebase audit.\n\nThe agents implemented scoped tasks against those documents. I decided the architecture and data model, read every change they produced, and rejected or corrected what did not meet the requirements.',
+        },
+        {
+          heading: 'Testing & Quality — Current Status',
+          content:
+            'I do not publish test results or coverage numbers for this project. Automated testing is the area I am actively learning and building up.\n\nAnd even when tests pass, that only shows the cases someone thought to write — it is not proof that the product is correct.',
+        },
+      ],
+      roleOverview: {
+        heading: 'My Role',
+        content:
+          'Sole Product Engineer. I built ABNA Commerce alone, from an empty repository to a live product.',
+        responsibilities: [
+          'Me: requirements, UI/UX design, UML system flows, database design, and architecture decisions.',
+          'Me: Row Level Security policies, Midtrans and Biteship integration, and release to production.',
+          'AI agents (Claude Code, Codex): implementation of tasks I specified — every change reviewed by me.',
+          'Third parties: Supabase hosting, Midtrans payment processing, and Biteship shipping services.',
+        ],
+      },
+      conclusion: {
+        heading: 'Where It Stands',
+        content:
+          'ABNA Commerce is live in production at a small scale. The next engineering priority is automated test coverage for checkout, order access rules, and the payment and shipping integrations.',
+      },
+    },
+  },
   {
     id: 'abna-picks',
     title: 'ABNA PICKS',
@@ -704,169 +740,6 @@ export const projects: Project[] = [
         heading: 'More Than a Fragrance Recommendation Tool',
         content:
           'ABNA PICKS demonstrates how a recommendation system can become more valuable when customer experience and business intelligence are designed together.\n\nThe project does not stop at answering the question, "Which perfume should I buy?"\n\nIt also explores the larger questions behind every recommendation:\n\nWho are the customers?\n\nWhat do they prefer?\n\nWhere do they drop off?\n\nWhich fragrances perform best?\n\nWhich customer segments show the strongest preferences?\n\nBy connecting these questions into one system, ABNA PICKS becomes more than a recommendation tool. It becomes a customer intelligence platform built around the fragrance discovery experience.',
-      },
-    },
-  },
-  {
-    id: 'abna-commerce',
-    title: 'ABNA Commerce',
-    subtitle: 'Full-Stack E-commerce Platform for Fragrance Retail · In Progress',
-    category: 'Web / Product Development',
-    role: 'Product Engineer · Full-Stack Development · AI-Assisted Development',
-    projectType: 'Single-Seller E-commerce Platform',
-    year: '2026',
-    client: 'ABNA Parfum',
-    description:
-      'ABNA Commerce is a single-seller e-commerce platform being developed for ABNA Parfum. The platform aims to provide a complete online fragrance shopping experience while supporting the business operational needs.\n\nUnlike a generic e-commerce catalog, ABNA Commerce includes fragrance-specific product discovery features that allow customers to filter products based on fragrance family, top notes, middle notes, base notes, occasion, and gender.\n\nThe platform also includes product detail pages with variant selection, checkout workflows, payment integration through Midtrans, and shipping integration through Biteship.\n\nThis project is currently in progress and is presented as an active product engineering initiative rather than a fully launched or completed product.',
-    coverImage: '/images/abna%20commerce/abna%20hero%20section.webp',
-    image: '/images/abna%20commerce/abna%20hero%20section.webp',
-    images: [
-      '/images/abna%20commerce/abna%20hero%20section.webp',
-      '/images/abna%20commerce/abna%20product%20section.webp',
-      '/images/abna%20commerce/abna%20katalog.webp',
-      '/images/abna%20commerce/abna%20product%20detail.png',
-      '/images/abna%20commerce/abna%20product%20detail%202.webp',
-      '/images/abna%20commerce/abna%20cart.png',
-    ],
-    coverPlaceholder: 'analytics',
-    visitUrl: 'https://abna.id/',
-    externalUrl: 'https://abna.id/',
-    links: {
-      live: 'https://abna.id/',
-    },
-    tools: [
-      'Next.js',
-      'React',
-      'TypeScript',
-      'Tailwind CSS',
-      'Supabase',
-      'PostgreSQL',
-      'Midtrans',
-      'Biteship',
-      'Codex',
-      'Postman',
-    ],
-    technologies: [
-      'Next.js',
-      'React',
-      'TypeScript',
-      'Tailwind CSS',
-      'Supabase',
-      'PostgreSQL',
-      'Midtrans',
-      'Biteship',
-      'Codex',
-      'Postman',
-      'Product Engineering',
-      'Single-Seller Commerce Architecture',
-      'Fragrance Discovery UX',
-      'Checkout & Order Flow',
-      'Operational Commerce Logic',
-    ],
-    highlights: [
-      'Fragrance-first discovery experience with catalog filtering by fragrance family, notes, occasion, and gender.',
-      'Product detail and variant selection flow tuned for customer decision-making in fragrance purchases.',
-      'Checkout, payment, and shipping integrations designed to support a single-seller commerce workflow.',
-      'Product engineering foundation built around business rules, product logic, and reliable operational behavior.',
-      'Current project status is In Progress, with the platform presented as an active development initiative rather than a completed launch.',
-    ],
-    caseStudy: {
-      overview: {
-        heading: 'Overview',
-        content:
-          'ABNA Commerce is a single-seller e-commerce platform being developed for ABNA Parfum. The platform aims to provide a complete online fragrance shopping experience while supporting the business operational needs.\n\nUnlike a generic e-commerce catalog, ABNA Commerce includes fragrance-specific product discovery features that allow customers to filter products based on fragrance family, top notes, middle notes, base notes, occasion, and gender.\n\nThe platform also includes product detail pages with variant selection, checkout workflows, payment integration through Midtrans, and shipping integration through Biteship.\n\nThe project is currently in progress and should be understood as a live product engineering initiative, not a fully launched or completed commercial platform.',
-        workflowSteps: [
-          'Product Discovery',
-          'Variant Selection',
-          'Checkout & Payment',
-          'Shipping Logic',
-          'Operational Commerce',
-        ],
-      },
-      featureShowcases: {
-        heading: 'Product Experience & Core Features',
-        intro:
-          'The core experience focuses on fragrance-first discovery, clear product understanding, and a checkout flow that aligns with the buying journey for a premium fragrance retail brand.',
-        features: [
-          {
-            title: '1. Fragrance Discovery & Catalog Experience',
-            description:
-              'Customers can browse a fragrance catalog with product filters and clear collection layouts to help them find scents that suit their preferences.',
-            image: '/images/abna%20commerce/abna%20katalog.webp',
-            imageAlt: 'ABNA Parfum catalog with fragrance filters and product cards',
-          },
-          {
-            title: '2. Curated Product Sections',
-            description:
-              'The storefront presents curated fragrance collections and product recommendations as part of the shopping experience.',
-            image: '/images/abna%20commerce/abna%20product%20section.webp',
-            imageAlt: 'Curated fragrance product section on the ABNA storefront',
-          },
-          {
-            title: '3. Product Detail & Variant Selection',
-            description:
-              'Product pages bring fragrance details, pricing, and available variants together to support an informed purchase decision.',
-            image: '/images/abna%20commerce/abna%20product%20detail.png',
-            imageAlt: 'ABNA Parfum product detail page with variant selection',
-          },
-          {
-            title: '4. Fragrance Notes & Product Story',
-            description:
-              'The product experience also explains fragrance layers and helps customers understand the character of a scent.',
-            image: '/images/abna%20commerce/abna%20product%20detail%202.webp',
-            imageAlt: 'Fragrance notes and product storytelling on ABNA Commerce',
-          },
-          {
-            title: '5. Cart & Purchase Review',
-            description:
-              'The cart lets customers review selected products and quantities before continuing to checkout.',
-            image: '/images/abna%20commerce/abna%20cart.png',
-            imageAlt: 'ABNA Commerce cart with selected products and checkout summary',
-          },
-        ],
-      },
-      technicalArchitecture: {
-        heading: 'Technical Implementation',
-        content:
-          'ABNA Commerce is being developed as a modern full-stack commerce product using Next.js, React, TypeScript, and Tailwind CSS. The frontend is structured to support a strong product experience, while Supabase and PostgreSQL provide a reliable data foundation for catalog, cart, order, and operational logic.\n\nMidtrans and Biteship are integrated to support payment and shipping workflows, while the engineering approach is shaped by product requirements, business rules, and practical implementation constraints. The system is designed to remain maintainable as business needs evolve.',
-        tags: [
-          {
-            category: 'Frontend',
-            items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
-          },
-          {
-            category: 'Data & Backend',
-            items: ['Supabase', 'PostgreSQL', 'Server-side product logic'],
-          },
-          {
-            category: 'Commerce & Operations',
-            items: ['Midtrans', 'Biteship', 'Checkout flow', 'Shipping logic'],
-          },
-          {
-            category: 'Product Engineering Workflow',
-            items: ['Business rule definition', 'AI-assisted implementation', 'Product validation'],
-          },
-        ],
-      },
-      roleOverview: {
-        heading: 'My Role',
-        content:
-          'Product Engineer · Full-Stack Development · AI-Assisted Product Engineering\n\nI work as the Product Engineer responsible for shaping ABNA Commerce from product direction to implementation. My role covers understanding the business and user needs, translating them into product flow and technical requirements, designing the user experience, and building the platform using Next.js, React, TypeScript, and Supabase.',
-        responsibilities: [
-          'Defining product direction and business requirements for the commerce experience.',
-          'Translating operational needs into UX flows, interface structure, and business rules.',
-          'Designing product discovery, detail page, checkout, and fulfillment decision paths.',
-          'Implementing the application using Next.js, React, TypeScript, and Supabase.',
-          'Defining engineering rules, constraints, and technical instructions for AI-assisted coding workflows.',
-          'Validating implementation quality through product review, testing, and debugging with Codex and supporting tools.',
-        ],
-        concludingNote:
-          'This project reflects a product engineering approach that combines product thinking, technical implementation, business logic, and AI-assisted development in one iterative workflow.',
-      },
-      conclusion: {
-        heading: 'Conclusion',
-        content:
-          'ABNA Commerce is being developed as an e-commerce platform centered on fragrance discovery, product trust, and operational clarity.\n\nThe project remains in progress, and the work is focused on building the right product foundation, commercial flow, and experience decisions before presenting it as a completed launch-ready product.\n\nThe goal is to create a reliable, product-led commerce experience that supports ABNA Parfum’s business goals while delivering a clear and engaging buying journey for customers.',
       },
     },
   },

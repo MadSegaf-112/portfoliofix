@@ -87,34 +87,6 @@ export const ResumeDesktopIcon: React.FC = () => (
 );
 
 // Figma Icon (Refined glossy black squircle with precision 5-color emblem)
-export const FigmaDesktopIcon: React.FC = () => (
-  <svg viewBox="0 0 64 64" width="58" height="58" fill="none" className="desktop-custom-svg">
-    <defs>
-      <linearGradient id="figmaBg" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
-        <stop stopColor="#2A2A2E" />
-        <stop offset="1" stopColor="#141416" />
-      </linearGradient>
-      <linearGradient id="figmaBezel" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
-        <stop stopColor="white" stopOpacity="0.3" />
-        <stop offset="0.4" stopColor="white" stopOpacity="0.05" />
-        <stop offset="1" stopColor="black" stopOpacity="0.5" />
-      </linearGradient>
-      <filter id="figmaDrop" x="-10%" y="-10%" width="120%" height="130%">
-        <feDropShadow dx="0" dy="5" stdDeviation="4" floodColor="#000000" floodOpacity="0.4" />
-      </filter>
-    </defs>
-    <rect width="64" height="64" rx="15" fill="url(#figmaBg)" filter="url(#figmaDrop)" />
-    <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" stroke="url(#figmaBezel)" strokeWidth="1.5" />
-    <g transform="translate(19, 13)">
-      <path d="M6.5 13C6.5 9.41 9.41 6.5 13 6.5H19.5V19.5H13C9.41 19.5 6.5 16.59 6.5 13Z" fill="#F24E1E" />
-      <path d="M19.5 6.5H26C29.59 6.5 32.5 9.41 32.5 13C32.5 16.59 29.59 19.5 26 19.5H19.5V6.5Z" fill="#FF7262" />
-      <path d="M19.5 19.5H26C29.59 19.5 32.5 22.41 32.5 26C32.5 29.59 29.59 32.5 26 32.5C22.41 32.5 19.5 29.59 19.5 26V19.5Z" fill="#1ABCFE" />
-      <path d="M6.5 26C6.5 22.41 9.41 19.5 13 19.5H19.5V32.5H13C9.41 32.5 6.5 29.59 6.5 26Z" fill="#A259FF" />
-      <path d="M6.5 39C6.5 35.41 9.41 32.5 13 32.5H19.5V39C19.5 42.59 16.59 45.5 13 45.5C9.41 45.5 6.5 42.59 6.5 39Z" fill="#0ACF83" />
-    </g>
-  </svg>
-);
-
 // About Me (AppStore Blue squircle with dimensional ruler-pencil 'A')
 export const AboutMeDesktopIcon: React.FC = () => (
   <svg viewBox="0 0 64 64" width="58" height="58" fill="none" className="desktop-custom-svg">
@@ -196,45 +168,10 @@ export const ProjectThumbnailCard: React.FC<ProjectThumbnailCardProps> = ({
 );
 
 // 1. Google Ads Dashboard Thumbnail (Right-Upper)
-export const GoogleAdsDashboardThumbnailArt: React.FC = () => (
-  <ProjectThumbnailCard
-    image="/images/googleadsdashboard.webp"
-    clipId="thumb-googleads-dashboard"
-  />
-);
-
 // 2. Google Ads Analytics Thumbnail (Left)
-export const GoogleAdsAnalyticsThumbnailArt: React.FC = () => (
-  <ProjectThumbnailCard
-    image="/images/googleadsanalytics.webp"
-    clipId="thumb-googleads-analytics"
-  />
-);
-
 // 3. Express Analytics Dashboard Thumbnail (Center-Left)
-export const ExpressAnalyticsThumbnailArt: React.FC = () => (
-  <ProjectThumbnailCard
-    image="/images/express.webp"
-    clipId="thumb-express-analytics"
-  />
-);
-
 // 4. FYP Media Thumbnail (Right-Center)
-export const FypMediaThumbnailArt: React.FC = () => (
-  <ProjectThumbnailCard
-    image="/images/fypmedia.webp"
-    clipId="thumb-fyp-media"
-  />
-);
-
 // 5. ZenHome Thumbnail (Left-Lower)
-export const ZenHomeThumbnailArt: React.FC = () => (
-  <ProjectThumbnailCard
-    image="/images/zenhome.webp"
-    clipId="thumb-zenhome"
-  />
-);
-
 // 6. ASUS Fits For U Thumbnail (Middle-Right)
 export const AsusFitsForUThumbnailArt: React.FC = () => (
   <ProjectThumbnailCard

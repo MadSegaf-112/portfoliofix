@@ -26,7 +26,10 @@ export const ExperienceApp: React.FC = () => {
                 </div>
                 <div>
                   <h2>{exp.company}</h2>
-                  <span className="experience-role">{exp.role}</span>
+                  <span className="experience-role">
+                    {exp.role}
+                    {exp.period && ` · ${exp.period}`}
+                  </span>
                 </div>
               </div>
             </div>

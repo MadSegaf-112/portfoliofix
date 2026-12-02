@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -9,33 +9,20 @@ import {
 import type { Project } from '@/types';
 import { useLanguage } from '@/context/LanguageContext';
 
-export const ProjectsApp: React.FC = () => {
+interface ProjectsAppProps {
+  selectedProjectId: string;
+  mobileShowDetail: boolean;
+  onOpenProject: (id: string) => void;
+  onBackToProjects: () => void;
+}
+
+export const ProjectsApp: React.FC<ProjectsAppProps> = ({ selectedProjectId, mobileShowDetail, onOpenProject, onBackToProjects }) => {
   const { t, data } = useLanguage();
   const projects = data?.projects || [];
-  const [selectedProjectId, setSelectedProjectId] = useState<string>(projects[0]?.id || 'asus-fits-for-u');
-  const [mobileShowDetail, setMobileShowDetail] = useState<boolean>(false);
-
   const selectedProject: Project =
     projects.find((p) => p.id === selectedProjectId) || projects[0];
 
-  React.useEffect(() => {
-    const handleOpenProject = (e: Event) => {
-      const customEvent = e as CustomEvent<string>;
-      if (customEvent.detail) {
-        setSelectedProjectId(customEvent.detail);
-        setMobileShowDetail(true);
-      }
-    };
-    window.addEventListener('select-portfolio-project', handleOpenProject);
-    return () => {
-      window.removeEventListener('select-portfolio-project', handleOpenProject);
-    };
-  }, []);
-
-  const handleSelectProject = (id: string) => {
-    setSelectedProjectId(id);
-    setMobileShowDetail(true);
-  };
+  const handleSelectProject = onOpenProject;
 
   const visitUrl = selectedProject.visitUrl || selectedProject.externalUrl || selectedProject.links?.live;
 
@@ -72,7 +59,7 @@ export const ProjectsApp: React.FC = () => {
             {/* Mobile Back button */}
             <button
               className="finder-mobile-back-btn"
-              onClick={() => setMobileShowDetail(false)}
+              onClick={() => onBackToProjects()}
               aria-label="Back to projects list"
             >
               <ArrowLeft size={14} />
@@ -966,7 +953,7 @@ export const ProjectsApp: React.FC = () => {
               {/* 30. Project Highlights */}
               {selectedProject.highlights && selectedProject.highlights.length > 0 && (
                 <section className="project-study-section">
-                  <h2 className="project-study-heading">Project Highlights</h2>
+                  <h2 className="project-study-heading">{t('projects.keyFeatures')}</h2>
                   <div className="project-highlights-card">
                     <ul className="project-points-list">
                       {selectedProject.highlights.map((h, i) => (
@@ -983,7 +970,7 @@ export const ProjectsApp: React.FC = () => {
               {/* 31. Tools & Technologies */}
               {selectedProject.technologies && selectedProject.technologies.length > 0 && (
                 <section className="project-study-section">
-                  <h2 className="project-study-heading">Tools & Technologies</h2>
+                  <h2 className="project-study-heading">{t('projects.techStack')}</h2>
                   <div className="showcase-tech-tags">
                     {selectedProject.technologies.map((t) => (
                       <span key={t} className="showcase-tag">

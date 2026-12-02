@@ -222,21 +222,19 @@ export const getLocalizedProjects = (lang: 'EN' | 'ID'): Project[] => {
       case 'abna-commerce':
         return {
           ...project,
-          title: 'ABNA Commerce',
-          subtitle: 'Platform E-commerce Full-Stack untuk Retail Parfum · Dalam Proses',
-          category: 'Pengembangan Web / Produk',
-          role: 'Product Engineer · Pengembangan Full-Stack · AI-Assisted Development',
+          subtitle: 'Platform E-commerce Produksi untuk Retail Parfum · Live, skala kecil',
+          role: 'Product Engineer Tunggal · UI/UX, Database, Desain Sistem & Pengembangan',
           projectType: 'Platform E-commerce Single-Seller',
-          year: '2026',
-          client: 'ABNA Parfum',
+          summary:
+            'Platform e-commerce single-seller untuk brand parfum yang sudah live. Saya merancang dan membangunnya sendiri dari nol — UI/UX, system flow UML, database, dan implementasi dengan Claude Code dan Codex.',
           description:
-            'ABNA Commerce adalah platform e-commerce single-seller yang sedang dikembangkan untuk ABNA Parfum. Platform ini dirancang untuk menghadirkan pengalaman belanja parfum online yang lengkap sekaligus mendukung kebutuhan operasional bisnis.\n\nBerbeda dari katalog e-commerce umum, ABNA Commerce memiliki fitur pencarian dan penyaringan produk berbasis kebutuhan pelanggan, seperti family fragrance, top notes, middle notes, base notes, occasion, dan gender.\n\nPlatform ini juga mencakup halaman detail produk dengan pemilihan varian, alur checkout, integrasi pembayaran melalui Midtrans, serta integrasi pengiriman melalui Biteship.\n\nProyek ini masih dalam tahap pengembangan dan disajikan sebagai inisiatif product engineering yang sedang berjalan, bukan produk yang sudah diluncurkan sepenuhnya.',
+            'ABNA Commerce adalah platform e-commerce di balik abna.id, sudah live di produksi dengan skala kecil. Saya membangunnya sendiri dari nol: desain UI/UX, system flow UML, desain database, dan pengembangan bersama AI coding agent.\n\nPlatform ini mencakup penemuan produk khusus parfum, produk berbasis varian, keranjang dan checkout, pembayaran melalui Midtrans, dan pengiriman melalui Biteship — di atas stack Next.js dan Supabase dengan Row Level Security yang mengatur siapa boleh membaca dan mengubah data.',
           highlights: [
-            'Pengalaman penemuan produk berbasis parfum dengan filter keluarga aroma, notes, occasion, dan gender.',
-            'Flow detail produk dan pemilihan varian yang dirancang untuk mendukung keputusan pembelian parfum.',
-            'Alur checkout, pembayaran, dan pengiriman yang difokuskan untuk model e-commerce single-seller.',
-            'Fondasi product engineering yang dibangun dari aturan bisnis, logika produk, dan perilaku sistem yang andal.',
-            'Status proyek saat ini masih Dalam Proses dan belum dipresentasikan sebagai produk yang sudah diluncurkan.',
+            'Live di produksi di abna.id, dengan skala kecil.',
+            'Dibangun sendiri dari nol: UI/UX, system flow UML, desain database, dan pengembangan.',
+            'Row Level Security di setiap tabel: katalog bisa dibaca publik, pelanggan hanya mengakses datanya sendiri, perubahan data hanya oleh admin.',
+            'Pembayaran Midtrans dan pengiriman Biteship terintegrasi ke checkout.',
+            'Diimplementasikan dengan Claude Code dan Codex; setiap perubahan dari AI di-review sebelum dirilis.',
           ],
           caseStudy: project.caseStudy
             ? {
@@ -244,99 +242,172 @@ export const getLocalizedProjects = (lang: 'EN' | 'ID'): Project[] => {
                 overview: {
                   heading: 'Gambaran Umum',
                   content:
-                    'ABNA Commerce adalah platform e-commerce single-seller yang sedang dikembangkan untuk ABNA Parfum. Platform ini dirancang untuk menghadirkan pengalaman belanja parfum online yang lengkap sekaligus mendukung kebutuhan operasional bisnis.\n\nBerbeda dari katalog e-commerce umum, ABNA Commerce memiliki fitur pencarian dan penyaringan produk berbasis kebutuhan pelanggan, seperti family fragrance, top notes, middle notes, base notes, occasion, dan gender.\n\nPlatform ini juga mencakup halaman detail produk dengan pemilihan varian, alur checkout, integrasi pembayaran melalui Midtrans, serta integrasi pengiriman melalui Biteship.\n\nProyek ini masih dalam tahap pengembangan dan harus dipahami sebagai inisiatif product engineering aktif, bukan platform komersial yang sudah diluncurkan sepenuhnya.',
+                    'ABNA Commerce adalah toko online ABNA Parfum, live di abna.id dan saat ini berjalan dengan skala kecil.\n\nSaya satu-satunya engineer di proyek ini. Saya merancang UI/UX, menulis system flow UML, mendesain database, dan membangun aplikasinya — menggunakan Claude Code dan Codex untuk mengimplementasikan pekerjaan yang saya spesifikasikan dan review.',
                   workflowSteps: [
-                    'Penemuan Produk',
-                    'Pemilihan Varian',
-                    'Checkout & Pembayaran',
-                    'Logistik Pengiriman',
-                    'Operasional Commerce',
+                    'Requirement',
+                    'UML & Model Data',
+                    'Desain UI/UX',
+                    'Build Berbantuan AI',
+                    'Review & Rilis',
+                  ],
+                },
+                problem: {
+                  heading: 'Masalah Bisnis',
+                  content:
+                    'Brand parfum yang berjualan online butuh lebih dari sekadar grid produk generik. Pelanggan memilih parfum berdasarkan karakter — keluarga aroma, notes, occasion — dan membeli ukuran botol tertentu. Bisnis perlu mengelola katalog itu, menerima pembayaran, dan mengirim pesanan tanpa proses manual.',
+                  questions: [
+                    'Bagaimana pelanggan menemukan aroma yang tidak bisa mereka cium?',
+                    'Bagaimana satu parfum dijual dalam beberapa ukuran, masing-masing dengan harga dan stok sendiri?',
+                    'Bagaimana pembayaran dan pengiriman terhubung ke pesanan tanpa kerja manual?',
+                    'Siapa yang boleh membaca atau mengubah produk, pesanan, dan data pelanggan?',
                   ],
                 },
                 featureShowcases: {
-                  heading: 'Pengalaman Produk & Fitur Utama',
-                  intro:
-                    'Pengalaman utama berfokus pada penemuan produk berbasis parfum, pemahaman produk yang jelas, serta alur checkout yang konsisten dengan perjalanan pembelian konsumen premium.',
+                  heading: 'Pengalaman Produk',
+                  intro: 'Tangkapan layar dari storefront yang sudah live.',
                   features: [
                     {
-                      title: '1. Penemuan Produk & Katalog Parfum',
+                      title: '1. Penemuan Parfum & Katalog',
                       description:
-                        'Pelanggan dapat menjelajahi katalog parfum dengan filter produk dan tampilan koleksi yang jelas untuk membantu menemukan aroma sesuai preferensi mereka.',
+                        'Pelanggan memfilter katalog berdasarkan keluarga aroma, top, middle, dan base notes, occasion, serta gender.',
                       image: '/images/abna%20commerce/abna%20katalog.webp',
                       imageAlt: 'Katalog ABNA Parfum dengan filter aroma dan kartu produk',
                     },
                     {
                       title: '2. Bagian Produk Pilihan',
                       description:
-                        'Halaman storefront menampilkan koleksi parfum pilihan dan rekomendasi produk sebagai bagian dari pengalaman belanja.',
+                        'Storefront menampilkan koleksi pilihan sebagai bagian dari pengalaman belanja.',
                       image: '/images/abna%20commerce/abna%20product%20section.webp',
                       imageAlt: 'Bagian produk pilihan pada storefront ABNA',
                     },
                     {
                       title: '3. Detail Produk & Pemilihan Varian',
                       description:
-                        'Halaman produk menyatukan detail parfum, harga, dan pilihan varian untuk membantu pelanggan mengambil keputusan pembelian.',
+                        'Setiap halaman produk menampilkan variannya — ukuran botol dengan harga masing-masing — sehingga pelanggan memilih tepat apa yang dibeli.',
                       image: '/images/abna%20commerce/abna%20product%20detail.png',
                       imageAlt: 'Halaman detail produk ABNA Parfum dengan pilihan varian',
                     },
                     {
                       title: '4. Notes Aroma & Cerita Produk',
                       description:
-                        'Pengalaman produk juga menjelaskan lapisan aroma dan membantu pelanggan memahami karakter sebuah parfum.',
+                        'Lapisan aroma dijelaskan agar pelanggan memahami karakter parfum sebelum membeli.',
                       image: '/images/abna%20commerce/abna%20product%20detail%202.webp',
                       imageAlt: 'Notes aroma dan informasi produk di ABNA Commerce',
                     },
                     {
                       title: '5. Keranjang & Ringkasan Belanja',
                       description:
-                        'Keranjang membantu pelanggan meninjau produk dan jumlah yang dipilih sebelum melanjutkan ke checkout.',
+                        'Keranjang membantu pelanggan meninjau produk dan jumlah sebelum checkout.',
                       image: '/images/abna%20commerce/abna%20cart.png',
                       imageAlt: 'Keranjang ABNA Commerce dengan produk pilihan dan ringkasan checkout',
                     },
                   ],
                 },
                 technicalArchitecture: {
-                  heading: 'Implementasi Teknis',
+                  heading: 'Solusi Teknis',
                   content:
-                    'ABNA Commerce sedang dikembangkan sebagai produk commerce full-stack modern berbasis Next.js, React, TypeScript, dan Tailwind CSS. Frontend dirancang untuk mendukung pengalaman produk yang kuat, sementara Supabase dan PostgreSQL menjadi fondasi data yang andal untuk katalog, cart, pesanan, dan logika operasional.\n\nMidtrans dan Biteship diintegrasikan untuk mendukung alur pembayaran dan pengiriman, sementara pendekatan engineering dibentuk oleh kebutuhan produk, aturan bisnis, dan batasan implementasi yang relevan. Sistem ini dirancang agar tetap mudah dipelihara seiring berkembangnya kebutuhan bisnis.',
+                    'Next.js dan React merender storefront, akun, dan checkout. Supabase menyediakan PostgreSQL, autentikasi, dan Row Level Security, sehingga aturan akses berada di database, bukan hanya di kode aplikasi. Midtrans dan Biteship adalah layanan pihak ketiga yang diintegrasikan ke checkout untuk pembayaran dan pengiriman.',
                   tags: [
-                    {
-                      category: 'Frontend',
-                      items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
-                    },
-                    {
-                      category: 'Data & Backend',
-                      items: ['Supabase', 'PostgreSQL', 'Logika produk server-side'],
-                    },
-                    {
-                      category: 'Commerce & Operasional',
-                      items: ['Midtrans', 'Biteship', 'Alur checkout', 'Logika pengiriman'],
-                    },
-                    {
-                      category: 'Workflow Product Engineering',
-                      items: ['Definisi aturan bisnis', 'Implementasi berbantuan AI', 'Validasi produk'],
-                    },
+                    { category: 'Frontend', items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'] },
+                    { category: 'Data & Auth', items: ['Supabase PostgreSQL', 'Supabase Auth', 'Row Level Security'] },
+                    { category: 'Integrasi Pihak Ketiga', items: ['Midtrans (pembayaran)', 'Biteship (pengiriman)'] },
+                    { category: 'AI Coding Agent', items: ['Claude Code', 'Codex'] },
                   ],
                 },
+                sections: [
+                  {
+                    heading: 'Arsitektur Sistem',
+                    intro: 'Tiga lapisan, masing-masing dengan pemilik yang jelas.',
+                    items: [
+                      {
+                        title: 'Aplikasi — Next.js',
+                        description:
+                          'Storefront, katalog, detail produk, keranjang, akun, dan checkout. Dirancang dan dibangun oleh saya.',
+                      },
+                      {
+                        title: 'Data & akses — Supabase',
+                        description:
+                          'PostgreSQL untuk katalog dan pesanan, Supabase Auth untuk login, dan kebijakan Row Level Security di setiap tabel.',
+                      },
+                      {
+                        title: 'Layanan eksternal — Midtrans & Biteship',
+                        description:
+                          'Pemrosesan pembayaran dan pengiriman dijalankan oleh penyedia tersebut. Bagian saya adalah integrasinya ke alur pesanan.',
+                      },
+                    ],
+                  },
+                  {
+                    heading: 'Desain Database',
+                    intro: 'Ditampilkan sebagai keputusan desain, bukan skema produksi.',
+                    items: [
+                      {
+                        title: 'Produk dan varian dipisahkan',
+                        description:
+                          'Satu parfum adalah satu produk; setiap ukuran botol adalah varian dengan harga dan stok sendiri. Stok memiliki check di database sehingga tidak bisa di bawah nol.',
+                      },
+                      {
+                        title: 'Pesanan menyimpan snapshot harga',
+                        description:
+                          'Setiap item pesanan menyimpan harga saat pembelian, sehingga perubahan harga katalog tidak mengubah pesanan lama.',
+                      },
+                      {
+                        title: 'Status dibatasi di database',
+                        description:
+                          'Status pesanan dan status pembayaran hanya menerima nilai yang sudah ditentukan, dan jumlah harus positif — data tidak valid ditolak sejak awal.',
+                      },
+                      {
+                        title: 'Role disimpan di tabel terpisah',
+                        description:
+                          'Akses admin berasal dari tabel role tersendiri, bukan dari flag di profil pelanggan.',
+                      },
+                    ],
+                  },
+                  {
+                    heading: 'Keamanan & Keandalan',
+                    items: [
+                      {
+                        title: 'Row Level Security di setiap tabel',
+                        description:
+                          'Kebijakan Row Level Security membatasi akses database berdasarkan pengguna dan role. Efektivitasnya bergantung pada ketepatan policy dan jalur akses, serta perlu diverifikasi melalui pengujian otorisasi.',
+                      },
+                      {
+                        title: 'Least privilege sebagai default',
+                        description:
+                          'Siapa pun bisa membaca katalog. Pelanggan hanya bisa membaca dan membuat pesanan serta profilnya sendiri. Hanya admin yang bisa mengubah produk, varian, dan status pesanan.',
+                      },
+                      {
+                        title: 'Batas pihak ketiga',
+                        description:
+                          'Pembayaran dan pengiriman berjalan di Midtrans dan Biteship. Saya bertanggung jawab atas cara ABNA memanggil layanan tersebut dan menangani hasilnya, bukan pemrosesan internal mereka.',
+                      },
+                    ],
+                  },
+                  {
+                    heading: 'Bagaimana AI Digunakan',
+                    content:
+                      'Saya menggunakan Claude Code dan Codex sebagai partner implementasi. Repository menyimpan instruksi tertulis untuk kedua agent (AGENTS.md dan CLAUDE.md), bersama spesifikasi requirement, skema database, review skema, dan audit codebase.\n\nAgent mengimplementasikan tugas yang terukur berdasarkan dokumen tersebut. Saya yang menentukan arsitektur dan model data, membaca setiap perubahan yang mereka hasilkan, dan menolak atau memperbaiki yang tidak sesuai requirement.',
+                  },
+                  {
+                    heading: 'Testing & Kualitas — Status Saat Ini',
+                    content:
+                      'Saya tidak mempublikasikan hasil test atau angka coverage untuk proyek ini. Automated testing adalah area yang sedang aktif saya pelajari dan bangun.\n\nDan meskipun test lulus, itu hanya menunjukkan kasus yang terpikir untuk ditulis — bukan bukti bahwa produk sudah benar.',
+                  },
+                ],
                 roleOverview: {
                   heading: 'Peran Saya',
                   content:
-                    'Product Engineer · Pengembangan Full-Stack · AI-Assisted Product Engineering\n\nSaya bekerja sebagai Product Engineer yang bertanggung jawab dalam membentuk ABNA Commerce dari arah produk hingga implementasi. Peran saya mencakup pemahaman kebutuhan bisnis dan pengguna, penerjemahan kebutuhan menjadi alur produk dan requirement teknis, desain pengalaman pengguna, serta pembangunan platform dengan Next.js, React, TypeScript, dan Supabase.',
+                    'Product Engineer tunggal. Saya membangun ABNA Commerce sendiri, dari repository kosong hingga produk yang live.',
                   responsibilities: [
-                    'Menentukan arah produk dan kebutuhan bisnis untuk pengalaman commerce.',
-                    'Menerjemahkan kebutuhan operasional ke dalam alur UX, struktur antarmuka, dan aturan bisnis.',
-                    'Merancang penemuan produk, halaman detail, checkout, dan keputusan fulfillment.',
-                    'Mengimplementasikan aplikasi menggunakan Next.js, React, TypeScript, dan Supabase.',
-                    'Menetapkan aturan engineering, kendala teknis, dan instruksi untuk workflow coding berbantuan AI.',
-                    'Memvalidasi kualitas implementasi melalui review produk, pengujian, dan debugging bersama Codex serta alat pendukung lainnya.',
+                    'Saya: requirement, desain UI/UX, system flow UML, desain database, dan keputusan arsitektur.',
+                    'Saya: kebijakan Row Level Security, integrasi Midtrans dan Biteship, serta rilis ke produksi.',
+                    'AI agent (Claude Code, Codex): implementasi tugas yang saya spesifikasikan — setiap perubahan di-review oleh saya.',
+                    'Pihak ketiga: hosting Supabase, pemrosesan pembayaran Midtrans, dan layanan pengiriman Biteship.',
                   ],
-                  concludingNote:
-                    'Proyek ini mencerminkan pendekatan product engineering yang menggabungkan pemikiran produk, implementasi teknis, logika bisnis, dan pengembangan berbantuan AI dalam satu workflow iteratif.',
                 },
                 conclusion: {
-                  heading: 'Kesimpulan',
+                  heading: 'Posisi Saat Ini',
                   content:
-                    'ABNA Commerce sedang dikembangkan sebagai platform e-commerce yang berfokus pada penemuan parfum, kepercayaan produk, dan kejelasan operasional.\n\nProyek ini masih dalam tahap pengembangan, dengan fokus utama pada pembangunan fondasi produk yang tepat, alur komersial yang solid, dan keputusan pengalaman yang sesuai sebelum dipresentasikan sebagai produk yang siap diluncurkan.\n\nTujuannya adalah menciptakan pengalaman commerce yang andal, terarah secara produk, dan mampu mendukung tujuan bisnis ABNA Parfum sekaligus memberikan perjalanan belanja yang jelas dan menarik bagi pelanggan.',
+                    'ABNA Commerce sudah live di produksi dengan skala kecil. Prioritas engineering berikutnya adalah cakupan automated test untuk checkout, aturan akses pesanan, serta integrasi pembayaran dan pengiriman.',
                 },
               }
             : undefined,

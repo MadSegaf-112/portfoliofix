@@ -7,21 +7,20 @@ import {
   AboutMeDesktopIcon,
   AbnaPicksThumbnailArt,
   AsusFitsForUThumbnailArt,
-  ExpressAnalyticsThumbnailArt,
-  FigmaDesktopIcon,
   FolderDesktopIcon,
   GitHubDesktopIcon,
-  GoogleAdsAnalyticsThumbnailArt,
-  GoogleAdsDashboardThumbnailArt,
-  FypMediaThumbnailArt,
   MusicDesktopIcon,
   ResumeDesktopIcon,
-  ZenHomeThumbnailArt,
 } from './DesktopIconArt';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { useLanguage } from '@/context/LanguageContext';
 
 interface DesktopProps {
+  selectedProjectId: string;
+  mobileShowDetail: boolean;
+  onOpenProject: (id: string) => void;
+  onBackToProjects: () => void;
+
   windows: Record<AppId, WindowState>;
   onOpenWindow: (id: AppId) => void;
   onCloseWindow: (id: AppId) => void;
@@ -45,6 +44,10 @@ export interface DesktopIconItem {
 }
 
 export const Desktop: React.FC<DesktopProps> = ({
+  selectedProjectId,
+  mobileShowDetail,
+  onOpenProject,
+  onBackToProjects,
   windows,
   onOpenWindow,
   onCloseWindow,
@@ -67,15 +70,6 @@ export const Desktop: React.FC<DesktopProps> = ({
     return () => window.removeEventListener('resize', checkMobile);
   }, []);
 
-  const handleOpenProject = (projectId: string) => {
-    onOpenWindow('projects');
-    window.setTimeout(() => {
-      window.dispatchEvent(
-        new CustomEvent('select-portfolio-project', { detail: projectId })
-      );
-    }, 0);
-  };
-
   // Centralized Desktop Items Configuration
   const desktopItems: DesktopIconItem[] = [
     // ================= TOP ROW =================
@@ -97,14 +91,15 @@ export const Desktop: React.FC<DesktopProps> = ({
       type: 'app',
       targetApp: 'resume',
     },
+
     {
-      id: 'figma',
-      title: 'Figma',
-      label: 'Figma',
+      id: 'engineering',
+      title: t('about.engineering'),
+      label: t('desktop.engineering'),
       position: { top: '58px', right: '9%' },
-      icon: FigmaDesktopIcon,
-      type: 'link',
-      linkUrl: 'https://figma.com',
+      icon: FolderDesktopIcon,
+      type: 'app',
+      targetApp: 'engineering',
     },
 
     // ================= UPPER-MIDDLE ROW =================
@@ -135,35 +130,8 @@ export const Desktop: React.FC<DesktopProps> = ({
       type: 'app',
       targetApp: 'about',
     },
-    {
-      id: 'google-ads-dashboard',
-      title: 'Google Ads Dashboard',
-      label: 'Google Ads\nDashboard',
-      position: { top: '105px', right: '29%' },
-      icon: GoogleAdsDashboardThumbnailArt,
-      type: 'project',
-      targetProjectId: 'google-ads-dashboard',
-    },
 
     // ================= MIDDLE ROW =================
-    {
-      id: 'google-ads-analytics',
-      title: 'Google Ads Analytics',
-      label: 'Google Ads\nAnalytics',
-      position: { top: '235px', left: '13%' },
-      icon: GoogleAdsAnalyticsThumbnailArt,
-      type: 'project',
-      targetProjectId: 'google-ads-analysis',
-    },
-    {
-      id: 'express-analytics-dashboard',
-      title: 'Express Analytics Dashboard',
-      label: 'Express Analytics\nDashboard',
-      position: { top: '250px', left: '45%' },
-      icon: ExpressAnalyticsThumbnailArt,
-      type: 'project',
-      targetProjectId: 'express-analytics-dashboard',
-    },
     {
       id: 'asus-fits-for-u',
       title: 'ASUS Fits For U',
@@ -175,24 +143,6 @@ export const Desktop: React.FC<DesktopProps> = ({
     },
 
     // ================= LOWER-MIDDLE ROW =================
-    {
-      id: 'zenhome',
-      title: 'ZenHome',
-      label: 'ZenHome',
-      position: { bottom: '205px', left: '24%' },
-      icon: ZenHomeThumbnailArt,
-      type: 'project',
-      targetProjectId: 'zenhome',
-    },
-    {
-      id: 'fyp-media',
-      title: 'FYP Media',
-      label: 'FYP Media',
-      position: { top: '280px', right: '33%' },
-      icon: FypMediaThumbnailArt,
-      type: 'project',
-      targetProjectId: 'fyp-media-news',
-    },
     // ================= BOTTOM ROW =================
     {
       id: 'about-me',
@@ -221,7 +171,7 @@ export const Desktop: React.FC<DesktopProps> = ({
     if (item.type === 'link' && item.linkUrl) {
       window.open(item.linkUrl, '_blank', 'noopener,noreferrer');
     } else if (item.type === 'project' && item.targetProjectId) {
-      handleOpenProject(item.targetProjectId);
+      onOpenProject(item.targetProjectId);
     } else if (item.type === 'app' && item.targetApp) {
       onOpenWindow(item.targetApp);
     }
@@ -274,7 +224,7 @@ export const Desktop: React.FC<DesktopProps> = ({
       {/* macOS-Style Language Switcher (Bottom Left) */}
       <LanguageSwitcher />
 
-      <WindowLayer
+      <WindowLayer selectedProjectId={selectedProjectId} mobileShowDetail={mobileShowDetail} onOpenProject={onOpenProject} onBackToProjects={onBackToProjects}
         windows={windows}
         onFocus={onFocusWindow}
         onClose={onCloseWindow}
